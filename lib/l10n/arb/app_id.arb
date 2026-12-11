@@ -1,7 +1,13 @@
 {
   "libraryLyricsSearchDescription": "Cari lirik yang tersimpan di lagu. Pencarian pertama bisa memerlukan waktu; ganti filter untuk menghentikannya.",
   "libraryLyricsIndexing": "Menyiapkan pencarian lirik: {count} lagu diperiksa",
-  "@libraryLyricsIndexing": {"placeholders": {"count": {"type": "int"}}},
+  "@libraryLyricsIndexing": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "libraryLyricsSearchIncomplete": "Beberapa lagu tidak dapat dibaca. Hasil mungkin belum lengkap.",
   "libraryLyricsRefresh": "Perbarui pencarian lirik",
   "networkErrorListing": "Server merespons, tetapi daftar foldernya tidak dapat dibaca. Untuk WebDAV, gunakan endpoint WebDAV. Untuk HTTP, gunakan daftar direktori atau URL audio langsung.",
@@ -12,24 +18,99 @@
   "extensionsStorageKeyConflict": "Kunci lokal dan keyring sistem berbeda. Penyimpanan tidak diubah dan kedua kunci tetap tersimpan.",
   "extensionsStorageKeyringUnavailable": "Keyring sistem tidak tersedia atau terkunci. Jalankan atau buka keyring sebelum beralih ke penyimpanan aman. Kunci lokal kamu tetap tersimpan.",
   "linkFileActionOn": "{action} di {name}",
+  "@linkFileActionOn": {
+    "description": "File operation on a named linked computer",
+    "placeholders": {
+      "action": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkFileActionsDescription": "Perubahan diterapkan pada file musik di {name}. Pekerjaan yang diterima tetap berjalan jika HP ini terputus.",
-  "linkFileDeleteConfirm": "Hapus {count} file musik dari {name}? File akan dihapus dari penyimpanan komputer tersebut.",
+  "@linkFileActionsDescription": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "linkFileDeleteConfirm": "Hapus {count} {count, plural, =1{file musik} other{file musik}} dari {name}? Ini akan menghapus file dari penyimpanan komputer tersebut.",
+  "@linkFileDeleteConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkFileJobs": "Perubahan file",
+  "@linkFileJobs": {
+    "description": "Title of the list of edits, conversions and deletions the phone started on the linked computer's music files"
+  },
   "linkFileJobsSubtitle": "Edit, konversi, dan penghapusan di {name}",
+  "@linkFileJobsSubtitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkFileJobsEmpty": "Belum ada perubahan file",
   "linkFileJobsEmptyMessage": "Edit, konversi, dan penghapusan lagu di komputer yang kamu mulai dari HP ini akan muncul di sini.",
   "linkDesktopFileJobsSubtitle": "Perubahan yang diminta dari HP kamu",
   "linkDesktopFileJobsEmptyMessage": "Edit, konversi, dan penghapusan yang diminta dari HP kamu akan muncul di sini.",
   "linkFileJobRequestedBy": "Dari {name}",
+  "@linkFileJobRequestedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkFileJobsView": "Lihat",
-  "linkFileJobProgress": "{finished} dari {total} lagu",
+  "@linkFileJobsView": {
+    "description": "Snackbar action that opens the file changes list to see which songs failed"
+  },
+  "linkFileJobsUnsupported": "Perbarui Mornye di komputer agar file musiknya bisa dikelola dari HP ini.",
+  "linkFileSelectionOneDevice": "Pilih lagu dari satu komputer yang terhubung (maksimal 100 lagu).",
+  "linkFileJobProgress": "{finished} dari {total} {total, plural, =1{lagu} other{lagu}}",
+  "@linkFileJobProgress": {
+    "placeholders": {
+      "finished": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "linkFileJobFailedCount": "{count} gagal",
+  "@linkFileJobFailedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "linkFileJobFinished": "{action} selesai di {name}",
+  "@linkFileJobFinished": {
+    "placeholders": {
+      "action": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkFileDeleting": "Menghapus...",
   "linkFileReading": "Membaca tag...",
   "linkFileSavingCover": "Menyimpan cover art...",
-  "linkFileJobsUnsupported": "Perbarui Mornye di komputer agar file musiknya bisa dikelola dari HP ini.",
-  "linkFileSelectionOneDevice": "Pilih lagu dari satu komputer yang terhubung (maksimal 100 lagu).",
   "linkFileCancelHint": "Hentikan setelah lagu yang sedang diproses",
   "linkFileJobCancelled": "Dihentikan",
   "linkFileJobQueued": "Dalam antrean",
@@ -73,6 +154,53 @@
   "networkUploading": "Mengupload ke penyimpanan jaringan",
   "@networkUploading": {
     "description": "Download queue status during upload of prepared audio to the network destination; a progress percentage may follow"
+  },
+  "networkUpload": "Unggah ke penyimpanan jaringan",
+  "@networkUpload": {
+    "description": "Library song action that copies songs stored on this device to a NAS or WebDAV folder; also the title of the folder choice sheet"
+  },
+  "networkUploadChooseFolder": "Pilih folder",
+  "@networkUploadChooseFolder": {
+    "description": "Subtitle of a network connection in the upload sheet; opens its folders to pick the upload destination"
+  },
+  "networkUploadHere": "Unggah ke folder ini",
+  "@networkUploadHere": {
+    "description": "Action in the network folder browser that picks the current folder as the upload destination"
+  },
+  "networkUploadDescription": "Lagu akan dimasukkan ke folder Artis/Album di sini. File yang sudah ada di server tidak akan pernah diganti.",
+  "@networkUploadDescription": {
+    "description": "Help below the upload destination action describing the folder layout and that existing server files are kept"
+  },
+  "networkUploadResult": "Diunggah {saved}, sudah ada {skipped}, gagal {failed}",
+  "@networkUploadResult": {
+    "description": "Snackbar after uploading Library songs to network storage",
+    "placeholders": {
+      "saved": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      },
+      "failed": {
+        "type": "int"
+      }
+    }
+  },
+  "networkUploadCancelled": "Unggahan dihentikan",
+  "@networkUploadCancelled": {
+    "description": "Snackbar when the listener cancels uploading Library songs to network storage"
+  },
+  "networkUploadFailed": "Tidak dapat mengunggah lagu. Periksa koneksi server dan pastikan akun ini bisa menulis ke folder.",
+  "@networkUploadFailed": {
+    "description": "Snackbar when uploading Library songs to network storage fails as a whole"
+  },
+  "networkUploadReadOnly": "Koneksi ini tidak menerima unggahan. Pilih folder SMB atau WebDAV.",
+  "@networkUploadReadOnly": {
+    "description": "Snackbar when the chosen upload destination is a read-only connection or no longer exists"
+  },
+  "networkUploadNoSongs": "Tidak ada lagu yang tersimpan di perangkat ini dalam pilihan ini.",
+  "@networkUploadNoSongs": {
+    "description": "Snackbar when the upload action is used on songs that already stream from a server"
   },
   "networkDownloadDescription": "Lagu disiapkan di perangkat, lalu diupload ke NAS. Biarkan aplikasi terbuka sampai upload selesai. Mencoba lagi akan gunakan audio yang disiapkan. File yang ada tetap disimpan; download baru dengan nama sama diberi akhiran nomor.",
   "@networkDownloadDescription": {
@@ -367,6 +495,35 @@
   "libraryNoActiveDownloads": "Tidak sedang download",
   "librarySearchHint": "Telusuri koleksimu",
   "libraryEmptyCollection": "Musik kamu akan muncul di sini",
+  "libraryFolders": "Folder",
+  "@libraryFolders": {
+    "description": "Library view that browses downloaded and scanned songs by the folders their files are in"
+  },
+  "libraryFolderCount": "{count, plural, =1{1 folder} other{{count} folder}}",
+  "@libraryFolderCount": {
+    "description": "Number of folders inside a Library folder",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "libraryFoldersEmptyTitle": "Belum ada folder",
+  "@libraryFoldersEmptyTitle": {
+    "description": "Title of the Folders view when the Library has no songs"
+  },
+  "libraryFoldersEmptyMessage": "Unduh lagu atau tambahkan folder musik di setelan Koleksi Lokal untuk menjelajahinya per folder.",
+  "@libraryFoldersEmptyMessage": {
+    "description": "Next step shown in the empty Folders view"
+  },
+  "libraryFolderMissing": "Folder ini tidak ada lagi di Koleksi",
+  "@libraryFolderMissing": {
+    "description": "Shown on an open folder page after its songs were deleted or moved"
+  },
+  "libraryFoldersLoadFailed": "Tidak dapat membaca folder",
+  "@libraryFoldersLoadFailed": {
+    "description": "Shown when the Folders view fails to load"
+  },
   "settingsTitle": "Setelan",
   "@settingsTitle": {
     "description": "Settings screen title"
@@ -869,6 +1026,14 @@
   "@artistPopular": {
     "description": "Section header for popular/top tracks"
   },
+  "artistLatestRelease": "Rilisan Terbaru",
+  "@artistLatestRelease": {
+    "description": "Artist page on desktop: heading above the newest album"
+  },
+  "artistTopSongs": "Lagu Teratas",
+  "@artistTopSongs": {
+    "description": "Artist page on desktop: heading above the artist's best known songs"
+  },
   "artistMonthlyListeners": "{count} pendengar bulanan",
   "@artistMonthlyListeners": {
     "description": "Monthly listener count display",
@@ -1031,20 +1196,65 @@
     "description": "Skip button text"
   },
   "setupNearbyEnable": "Izinkan Perangkat di Sekitar",
+  "@setupNearbyEnable": {
+    "description": "Setup step title and button for the Android Nearby devices permission; Nearby devices is the Android permission name"
+  },
   "setupNearbyDescription": "Mornye Link memakainya untuk menemukan komputermu di jaringan yang sama, dan penyimpanan jaringan memerlukannya untuk menjangkau server di rumah.",
+  "@setupNearbyDescription": {
+    "description": "Setup step explaining why Android's Nearby devices permission is needed"
+  },
   "setupNearbyGranted": "Perangkat di Sekitar Diizinkan!",
+  "@setupNearbyGranted": {
+    "description": "Setup message after the Nearby devices permission is granted"
+  },
   "permissionNearbyDevices": "Perangkat di sekitar",
+  "@permissionNearbyDevices": {
+    "description": "Nearby devices permission type label; use Android's name for this permission"
+  },
   "whatsNewLinkNearbyAllow": "Izinkan perangkat di sekitar",
+  "@whatsNewLinkNearbyAllow": {
+    "description": "Main button on the Nearby devices page of the What's New tour that asks for Android's Nearby devices permission"
+  },
   "whatsNewLinkNearbyGranted": "Perangkat di sekitar diizinkan",
+  "@whatsNewLinkNearbyGranted": {
+    "description": "Shown on the Nearby devices page of the What's New tour after the Nearby devices permission is granted"
+  },
   "whatsNewNearbyTitle": "Perangkat di sekitar",
+  "@whatsNewNearbyTitle": {
+    "description": "Title of the What's New page that asks for Android's Nearby devices permission; use Android's name for this permission"
+  },
   "whatsNewNearbyDesc": "Android kini meminta izin sebelum aplikasi bisa menjangkau perangkat lain di jaringanmu. Mornye memerlukannya untuk:",
+  "@whatsNewNearbyDesc": {
+    "description": "Description on the Nearby devices page of the What's New tour, followed by a list of uses"
+  },
   "whatsNewNearbyLinkTitle": "Menemukan komputermu",
+  "@whatsNewNearbyLinkTitle": {
+    "description": "Use of the Nearby devices permission: Mornye Link finds the computer"
+  },
   "whatsNewNearbyLinkBody": "Mornye Link mencari komputermu di Wi-Fi yang sama dan tetap terhubung dengannya.",
+  "@whatsNewNearbyLinkBody": {
+    "description": "Explains how Mornye Link uses the Nearby devices permission"
+  },
   "whatsNewNearbyStorageTitle": "Penyimpanan jaringan",
+  "@whatsNewNearbyStorageTitle": {
+    "description": "Use of the Nearby devices permission: SMB and WebDAV servers at home"
+  },
   "whatsNewNearbyStorageBody": "Putar musik dari NAS atau server di rumah lewat SMB atau WebDAV.",
+  "@whatsNewNearbyStorageBody": {
+    "description": "Explains how network storage uses the Nearby devices permission"
+  },
   "whatsNewNearbyPrivateTitle": "Hanya perangkatmu sendiri",
+  "@whatsNewNearbyPrivateTitle": {
+    "description": "Reassurance on the Nearby devices page of the What's New tour"
+  },
   "whatsNewNearbyPrivateBody": "Mornye memakainya hanya untuk menjangkau perangkat di jaringanmu, tidak pernah untuk mengetahui lokasimu.",
+  "@whatsNewNearbyPrivateBody": {
+    "description": "Explains that the Nearby devices permission is not used for location"
+  },
   "whatsNewNearbyRefused": "Tidak diizinkan. Mornye Link dan penyimpanan jaringan tidak aktif sampai kamu mengizinkan Perangkat di sekitar untuk Mornye di pengaturan Android.",
+  "@whatsNewNearbyRefused": {
+    "description": "Shown on the Nearby devices page of the What's New tour after the permission is refused"
+  },
   "setupNext": "Lanjut",
   "@setupNext": {
     "description": "Next button text"
@@ -1170,7 +1380,7 @@
   "@dialogDeleteSelectedTitle": {
     "description": "Dialog title - delete selected items"
   },
-  "dialogDeleteSelectedMessage": "Hapus {count} {count, plural, =1{lagu} other{lagu}} dari histori?\n\nIni juga akan menghapus file dari penyimpanan.",
+  "dialogDeleteSelectedMessage": "Hapus {count} {count, plural, =1{lagu} other{lagu}} dari penyimpanan? Tindakan ini tidak bisa dibatalkan.",
   "@dialogDeleteSelectedMessage": {
     "description": "Dialog message - delete selected tracks",
     "placeholders": {
@@ -1249,7 +1459,7 @@
   "@duplicatesKeepBestAll": {
     "description": "Button that keeps the highest-quality copy in every duplicate group and deletes the rest"
   },
-  "duplicatesKeepBestAllMessage": "Simpan kualitas terbaik dari {groupCount} {groupCount, plural, =1{lagu} other{lagu}} dan hapus {count} kualitas terendah dari {count, plural, =1{lagu} other{lagu}}?\n\nFile terhapus akan dihapus dari penyimpanan.",
+  "duplicatesKeepBestAllMessage": "Pilih salinan berkualitas terbaik dari {groupCount} {groupCount, plural, =1{lagu} other{lagu}} terduplikat dan hapus {count} {count, plural, =1{salinan} other{salinan}} lainnya?",
   "@duplicatesKeepBestAllMessage": {
     "description": "Confirmation message for keeping the best copy across every duplicate group",
     "placeholders": {
@@ -2121,7 +2331,7 @@
     "description": "Delete confirmation title"
   },
   "trackDeleteNetworkConfirmMessage": "Ini akan menghapus file secara permanen dari penyimpanan jaringan, koleksi, dan histori kamu.",
-  "snackbarDeleteTracksFailed": "Tak dapat hapus {count} {count, plural, =1{lagu} other{lagu}}. Periksa akses penyimpanan dan coba lagi.",
+  "snackbarDeleteTracksFailed": "Gagal menghapus {count} {count, plural, =1{lagu} other{lagu}}",
   "@snackbarDeleteTracksFailed": {
     "placeholders": {
       "count": {
@@ -2682,7 +2892,7 @@
   "@downloadedAlbumDeleteSelected": {
     "description": "Button - delete selected tracks"
   },
-  "downloadedAlbumDeleteMessage": "Hapus {count} {count, plural, =1{lagu} other{lagu}} dari album ini?\n\nIni juga akan menghapus file dari penyimpanan.",
+  "downloadedAlbumDeleteMessage": "Hapus {count} {count, plural, =1{lagu} other{lagu}} yang diunduh dari album ini?",
   "@downloadedAlbumDeleteMessage": {
     "description": "Delete confirmation with count",
     "placeholders": {
@@ -2704,7 +2914,7 @@
   "@downloadedAlbumTapToSelect": {
     "description": "Selection hint"
   },
-  "downloadedAlbumDeleteCount": "Hapus {count} {count, plural, =1{lagu} other{lagu}}",
+  "downloadedAlbumDeleteCount": "Menghapus {count} {count, plural, =1{lagu} other{lagu}}",
   "@downloadedAlbumDeleteCount": {
     "description": "Delete button text with count",
     "placeholders": {
@@ -3075,6 +3285,26 @@
   "@libraryCleanupMissingFilesSubtitle": {
     "description": "Subtitle for cleanup button"
   },
+  "libraryFindMovedDownloads": "Temukan Unduhan yang Dipindahkan",
+  "@libraryFindMovedDownloads": {
+    "description": "Library action that relinks downloads whose files were moved to the current download folder"
+  },
+  "libraryFindMovedDownloadsSubtitle": "Tautkan ulang unduhan yang kamu pindahkan ke folder unduhan saat ini, tanpa menghapus apa pun",
+  "@libraryFindMovedDownloadsSubtitle": {
+    "description": "Subtitle for the Find Moved Downloads action"
+  },
+  "libraryFindMovedDownloadsResult": "{relinked, plural, =0{Tidak ada unduhan yang dipindahkan} =1{1 unduhan ditautkan ulang} other{{relinked} unduhan ditautkan ulang}}{missing, plural, =0{} =1{ · 1 file masih belum ditemukan} other{ · {missing} file masih belum ditemukan}}",
+  "@libraryFindMovedDownloadsResult": {
+    "description": "Snackbar after Find Moved Downloads: downloads relinked, then downloads whose files are still missing",
+    "placeholders": {
+      "relinked": {
+        "type": "int"
+      },
+      "missing": {
+        "type": "int"
+      }
+    }
+  },
   "libraryClear": "Bersihkan Koleksi",
   "@libraryClear": {
     "description": "Button to clear all library entries"
@@ -3190,6 +3420,22 @@
   "libraryFilterAll": "Semua",
   "@libraryFilterAll": {
     "description": "Filter chip - show all library items"
+  },
+  "libraryReEnrichAll": "Perkaya Ulang Semua Trek",
+  "@libraryReEnrichAll": {
+    "description": "Library settings action - re-enrich the metadata of every track in the Library"
+  },
+  "libraryReEnrichAllSubtitle": "Cari dan lengkapi metadata untuk setiap trek di Perpustakaan, lalu tinjau perubahannya",
+  "@libraryReEnrichAllSubtitle": {
+    "description": "Subtitle for the Re-enrich All Tracks action"
+  },
+  "libraryReEnrichAllEmpty": "Tidak ada trek untuk diperkaya ulang. Trek dari koneksi jaringan tidak disertakan.",
+  "@libraryReEnrichAllEmpty": {
+    "description": "Snackbar when the Library has no tracks Re-enrich can write to"
+  },
+  "libraryReEnrichAllBusy": "Tunggu pemindaian Perpustakaan selesai, lalu coba lagi.",
+  "@libraryReEnrichAllBusy": {
+    "description": "Snackbar when Re-enrich All is started during a Library scan"
   },
   "libraryFilterDownloaded": "Didownload",
   "@libraryFilterDownloaded": {
@@ -3418,6 +3664,14 @@
     "description": "Tutorial completion message"
   },
   "whatsNewIntroTitle": "Mornye {version} sudah hadir",
+  "@whatsNewIntroTitle": {
+    "description": "First page of the tour shown once after updating; version is like 5.3",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
   "whatsNewIntroDesc": "Pembaruan terbesar kami sejauh ini. Ini sekilas yang baru.",
   "whatsNewLinkTitle": "Mornye Link",
   "whatsNewLinkDesc": "Hubungkan HP dan komputer di jaringan yang sama. Mornye Link masih beta.",
@@ -3468,7 +3722,18 @@
   "whatsNewFasterBackgroundTitle": "Lebih ringan di latar belakang",
   "whatsNewFasterBackgroundBody": "Aplikasi terbuka lebih cepat dan bekerja lebih sedikit saat musik diputar.",
   "whatsNewDone": "Mulai mendengarkan",
+  "@whatsNewDone": {
+    "description": "Button on the last page of the What's New tour"
+  },
   "whatsNewAboutTitle": "Yang baru di {version}",
+  "@whatsNewAboutTitle": {
+    "description": "About page row that reopens the What's New tour; version is like 5.3",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
   "libraryForceFullScan": "Paksa Pindai Ulang",
   "@libraryForceFullScan": {
     "description": "Button to force a complete rescan of library"
@@ -3961,7 +4226,7 @@
   "@trackConvertConfirmTitle": {
     "description": "Confirmation dialog title"
   },
-  "trackConvertConfirmMessage": "Ubah format {sourceFormat} ke {targetFormat} dengan bitrate {bitrate}?\n\nFile asli akan dihapus setelah ini.",
+  "trackConvertConfirmMessage": "Ubah dari {sourceFormat} ke {targetFormat} pada {bitrate}?\\n\\nFile asli akan dihapus setelah konversi selesai.",
   "@trackConvertConfirmMessage": {
     "description": "Confirmation dialog message",
     "placeholders": {
@@ -4229,7 +4494,7 @@
   "@collectionRemoveFromPlaylist": {
     "description": "Tooltip for removing track from playlist"
   },
-  "collectionDeleteFilesMessage": "Hapus permanen {count} file audio dari penyimpanan? Ini memengaruhi semua playlist yang menggunakan file tersebut.",
+  "collectionDeleteFilesMessage": "Hapus permanen {count} {count, plural, =1{file audio} other{file audio}} dari penyimpanan? Ini memengaruhi semua playlist yang menggunakan {count, plural, =1{file ini} other{file-file ini}}.",
   "@collectionDeleteFilesMessage": {
     "description": "Konfirmasi penghapusan file fisik dari seleksi koleksi, berbeda dari menghapus entri playlist",
     "placeholders": {
@@ -4345,7 +4610,7 @@
   "@selectionBatchConvertConfirmTitle": {
     "description": "Confirmation dialog title for batch conversion"
   },
-  "selectionBatchConvertConfirmMessage": "Ubah format {count} {count, plural, =1{lagu} other{lagu}} ke {format} dengan {bitrate}?\n\nFile asli akan dihapus setelah perubahan.",
+  "selectionBatchConvertConfirmMessage": "Ubah format {count} {count, plural, =1{lagu} other{lagu}} menjadi {format} dengan bitrate {bitrate}?",
   "@selectionBatchConvertConfirmMessage": {
     "description": "Confirmation dialog message for batch conversion",
     "placeholders": {
@@ -4360,7 +4625,7 @@
       }
     }
   },
-  "selectionBatchConvertConfirmMessageLossless": "Ubah format {count} {count, plural, =1{lagu} other{lagu}} ke {format}? (Lossless — kualitas dipertahankan)\n\nFile asli akan dihapus setelah perubahan.",
+  "selectionBatchConvertConfirmMessageLossless": "Ubah format {count} {count, plural, =1{lagu} other{lagu}} menjadi {format}? Kejerniannya tetap sama. FLAC bisa jauh lebih kecil daripada WAV atau AIFF.",
   "@selectionBatchConvertConfirmMessageLossless": {
     "description": "Confirmation dialog message for lossless batch conversion",
     "placeholders": {
@@ -4372,7 +4637,7 @@
       }
     }
   },
-  "selectionBatchConvertConfirmKeepOriginal": "Ubah format {count} {count, plural, =1{lagu} other{lagu}} ke {format}?\n\nFile asli akan disimpan dan file format baru akan ditambah ke koleksi baru.",
+  "selectionBatchConvertConfirmKeepOriginal": "Ubah format {count} {count, plural, =1{lagu} other{lagu}} menjadi {format} dan tetap simpan file asli?",
   "@selectionBatchConvertConfirmKeepOriginal": {
     "description": "Batch conversion confirmation when source files will be preserved",
     "placeholders": {
@@ -4606,7 +4871,7 @@
   "@backupContentsSettings": {
     "description": "Backup contents row label for settings"
   },
-  "backupContentsHistory": "{count} {count, plural, =1{histori} other{histori}}",
+  "backupContentsHistory": "{count} {count, plural, =1{item} other{item}} riwayat",
   "@backupContentsHistory": {
     "description": "Backup contents row for history count",
     "placeholders": {
@@ -4615,7 +4880,7 @@
       }
     }
   },
-  "backupContentsLiked": "{count} lagu {count, plural, =1{disukai} other{disukai}}",
+  "backupContentsLiked": "{count} {count, plural, =1{lagu} other{lagu}} disukai",
   "@backupContentsLiked": {
     "description": "Backup contents row for liked tracks count",
     "placeholders": {
@@ -4624,7 +4889,7 @@
       }
     }
   },
-  "backupContentsWishlist": "{count} lagu di {count, plural, =1{wishlist} other{wishlist}}",
+  "backupContentsWishlist": "{count} {count, plural, =1{lagu} other{lagu}} wishlist",
   "@backupContentsWishlist": {
     "description": "Backup contents row for wishlist tracks count",
     "placeholders": {
@@ -4668,7 +4933,7 @@
   "@backupIncludeSecretsDescription": {
     "description": "Explanation for the include-credentials toggle"
   },
-  "backupExtensionsRestoreFailed": "{count} {count, plural, =1{ekstensi} other{ekstensi}} tidak dapat diinstal ulang. Instal manual lewat repo.",
+  "backupExtensionsRestoreFailed": "{count} {count, plural, =1{ekstensi} other{ekstensi}} gagal dipulihkan",
   "@backupExtensionsRestoreFailed": {
     "description": "Snackbar/hint when some extensions failed to reinstall during restore",
     "placeholders": {
@@ -6884,10 +7149,16 @@
     "description": "Confirmation after cancelling the playback sleep timer"
   },
   "nowPlayingOpenInExternalPlayer": "Buka di pemutar eksternal",
-  "nowPlayingHideVolume": "Sembunyikan volume",
-  "nowPlayingShowVolume": "Tampilkan volume",
   "@nowPlayingOpenInExternalPlayer": {
     "description": "Menu item to open the current track in an external player"
+  },
+  "nowPlayingHideVolume": "Sembunyikan volume",
+  "@nowPlayingHideVolume": {
+    "description": "Now Playing menu item that removes the volume slider from the player"
+  },
+  "nowPlayingShowVolume": "Tampilkan volume",
+  "@nowPlayingShowVolume": {
+    "description": "Now Playing menu item that brings the volume slider back to the player"
   },
   "nowPlayingTabPlayer": "Pemutar",
   "@nowPlayingTabPlayer": {
@@ -6920,6 +7191,296 @@
   "nowPlayingNoLyricsOnline": "Lirik tidak ditemukan online",
   "@nowPlayingNoLyricsOnline": {
     "description": "Empty state after an online lyrics search for the playing track found nothing"
+  },
+  "nowPlayingTranslateLyricsTo": "Terjemahkan ke {language}",
+  "@nowPlayingTranslateLyricsTo": {
+    "description": "Player lyrics menu action that translates the current lyrics with the user's AI provider into the language chosen in settings; language is that language's own name",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "nowPlayingTranslateOtherLanguage": "Bahasa Lain…",
+  "@nowPlayingTranslateOtherLanguage": {
+    "description": "Player lyrics menu action that opens a sheet to translate the current lyrics into a language other than the one in settings"
+  },
+  "nowPlayingCancelTranslation": "Batalkan Terjemahan",
+  "@nowPlayingCancelTranslation": {
+    "description": "Player lyrics menu action that stops an AI lyrics translation in progress"
+  },
+  "nowPlayingTranslatingLyrics": "Menerjemahkan lirik, {percent}%",
+  "@nowPlayingTranslatingLyrics": {
+    "description": "Tooltip and screen reader label of the lyrics menu button while an AI translation runs",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "lyricsTranslateSheetTitle": "Terjemahkan ke",
+  "@lyricsTranslateSheetTitle": {
+    "description": "Title of the sheet that picks the language to translate the current lyrics into"
+  },
+  "lyricsTranslateSheetSubtitle": "Lirik akan dikirim ke {provider}.",
+  "@lyricsTranslateSheetSubtitle": {
+    "description": "Notice under the translate sheet title naming the AI provider that receives the lyrics",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "lyricsTranslatePartial": "{count, plural, =1{1 baris} other{{count} baris}} tidak dapat diterjemahkan",
+  "@lyricsTranslatePartial": {
+    "description": "Snackbar after an AI translation that left some lines untranslated",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lyricsTranslateAlreadyIn": "Lirik ini sudah dalam bahasa {language}",
+  "@lyricsTranslateAlreadyIn": {
+    "description": "Snackbar after an AI translation returned every line unchanged; language is the target language's own name",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "lyricsAiTranslation": "Terjemahan AI",
+  "@lyricsAiTranslation": {
+    "description": "Lyrics settings row and page title for translating lyrics with the user's own AI provider"
+  },
+  "lyricsAiTranslationOff": "Belum disiapkan",
+  "@lyricsAiTranslationOff": {
+    "description": "Subtitle of the AI Translation settings row before a provider is configured"
+  },
+  "lyricsAiTranslationNotice": "Lirik yang kamu terjemahkan dikirim ke penyedia yang kamu pilih, menggunakan kunci API milikmu sendiri. Ketentuan dan harga penyedia berlaku. Saat kamu mengatur fitur ini, Mornye menyimpannya bersama setelan aplikasi di perangkat ini. Jika kamu keluar, Mornye juga menghapusnya dari perangkat ini dan meminta server Mornye menghapus salinannya. Mornye mungkin tetap menyimpan setelan tertentu di perangkat setelah kamu keluar, seperti cache lirik dan materi, dan koneksi jaringan dan penyimpanan server.",
+  "@lyricsAiTranslationNotice": {
+    "description": "Privacy notice at the top of the AI translation settings page"
+  },
+  "lyricsAiSectionProvider": "Penyedia",
+  "@lyricsAiSectionProvider": {
+    "description": "AI translation settings section for the provider, key and model"
+  },
+  "lyricsAiSectionTranslation": "Terjemahan",
+  "@lyricsAiSectionTranslation": {
+    "description": "AI translation settings section for the target language and behavior"
+  },
+  "lyricsAiProvider": "Penyedia",
+  "@lyricsAiProvider": {
+    "description": "AI translation setting that picks the AI service"
+  },
+  "lyricsAiProviderCustom": "Server Kustom",
+  "@lyricsAiProviderCustom": {
+    "description": "AI provider choice for a self-hosted or other OpenAI-compatible server"
+  },
+  "lyricsAiProviderCustomSubtitle": "Server apa pun yang kompatibel dengan OpenAI, seperti Ollama atau LM Studio",
+  "@lyricsAiProviderCustomSubtitle": {
+    "description": "Subtitle of the custom AI provider choice"
+  },
+  "lyricsAiBaseUrl": "URL Server",
+  "@lyricsAiBaseUrl": {
+    "description": "AI translation setting for the address of a custom OpenAI-compatible server"
+  },
+  "lyricsAiBaseUrlInvalid": "Masukkan URL yang diawali dengan http:// atau https://",
+  "@lyricsAiBaseUrlInvalid": {
+    "description": "Validation error for the custom AI server URL"
+  },
+  "lyricsAiNotSet": "Belum diatur",
+  "@lyricsAiNotSet": {
+    "description": "Subtitle of an AI translation setting that has no value yet"
+  },
+  "lyricsAiApiKey": "Kunci API",
+  "@lyricsAiApiKey": {
+    "description": "AI translation setting for the user's API key"
+  },
+  "lyricsAiApiKeyOptional": "Opsional untuk server lokal",
+  "@lyricsAiApiKeyOptional": {
+    "description": "Subtitle of the API key setting for a custom server without a key"
+  },
+  "lyricsAiApiKeySaved": "Tersimpan, berakhiran {suffix}",
+  "@lyricsAiApiKeySaved": {
+    "description": "Subtitle of the API key setting showing only its last characters",
+    "placeholders": {
+      "suffix": {
+        "type": "String"
+      }
+    }
+  },
+  "lyricsAiApiKeyDescription": "Disimpan di penyimpanan aman perangkat ini dan hanya dikirim ke {provider}.",
+  "@lyricsAiApiKeyDescription": {
+    "description": "Explanation in the API key sheet",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "lyricsAiModel": "Model",
+  "@lyricsAiModel": {
+    "description": "AI translation setting for the model id"
+  },
+  "lyricsAiModelDefault": "Default ({model})",
+  "@lyricsAiModelDefault": {
+    "description": "Subtitle of the model setting when the provider's default model is used",
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "lyricsAiModelHint": "ID model",
+  "@lyricsAiModelHint": {
+    "description": "Hint of the model id text field"
+  },
+  "lyricsAiModelUseDefault": "Gunakan Default",
+  "@lyricsAiModelUseDefault": {
+    "description": "Action in the model sheet that returns to the provider's default model"
+  },
+  "lyricsAiModelLoad": "Muat Model",
+  "@lyricsAiModelLoad": {
+    "description": "Button in the model sheet that lists the models the provider offers"
+  },
+  "lyricsAiModelsEmpty": "Penyedia tidak mencantumkan model apa pun",
+  "@lyricsAiModelsEmpty": {
+    "description": "Shown in the model sheet when the provider's model list is empty"
+  },
+  "lyricsAiTestConnection": "Uji Koneksi",
+  "@lyricsAiTestConnection": {
+    "description": "AI translation settings action that translates one line to check the key and model"
+  },
+  "lyricsAiTestConnectionSubtitle": "Menerjemahkan satu baris untuk memeriksa kunci dan model",
+  "@lyricsAiTestConnectionSubtitle": {
+    "description": "Subtitle of the test connection action"
+  },
+  "lyricsAiTestSuccess": "Koneksi berfungsi",
+  "@lyricsAiTestSuccess": {
+    "description": "Snackbar after a successful AI translation connection test"
+  },
+  "lyricsAiTargetLanguage": "Terjemahkan ke",
+  "@lyricsAiTargetLanguage": {
+    "description": "AI translation setting for the target language"
+  },
+  "lyricsAiTargetLanguageApp": "Bahasa aplikasi ({language})",
+  "@lyricsAiTargetLanguageApp": {
+    "description": "Target language choice that follows the app language",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "lyricsAiInstruction": "Instruksi Tambahan",
+  "@lyricsAiInstruction": {
+    "description": "AI translation setting for optional guidance added to the translation request"
+  },
+  "lyricsAiInstructionNone": "Tidak ada",
+  "@lyricsAiInstructionNone": {
+    "description": "Subtitle of the extra instruction setting when it is empty"
+  },
+  "lyricsAiInstructionHint": "Misalnya: pertahankan rima jika memungkinkan",
+  "@lyricsAiInstructionHint": {
+    "description": "Hint of the extra instruction text field"
+  },
+  "lyricsAiAutoTranslate": "Terjemahkan Otomatis",
+  "@lyricsAiAutoTranslate": {
+    "description": "AI translation switch that translates lyrics as they open"
+  },
+  "lyricsAiAutoTranslateSubtitle": "Menerjemahkan lirik sinkron yang belum punya terjemahan saat kamu membukanya, menggunakan kuota penyedia kamu",
+  "@lyricsAiAutoTranslateSubtitle": {
+    "description": "Subtitle of the automatic AI translation switch"
+  },
+  "lyricsAiMode": "Mode Terjemahan",
+  "@lyricsAiMode": {
+    "description": "Select fast line translation or slower word-synced translation"
+  },
+  "lyricsAiModeFast": "Cepat",
+  "lyricsAiModeFastDescription": "Menerjemahkan per baris tanpa timing kata. Lebih cepat dengan keluaran lebih sedikit.",
+  "lyricsAiModeSynced": "Sinkron",
+  "lyricsAiModeSyncedDescription": "Menyelaraskan terjemahan dan romanisasi dengan kata serta frasa yang dinyanyikan. Lebih lama dan memerlukan lirik dengan timing kata.",
+  "lyricsAiRomanize": "Tambahkan Romanisasi",
+  "@lyricsAiRomanize": {
+    "description": "AI translation switch that also asks for romanized lyrics"
+  },
+  "lyricsAiRomanizeSubtitle": "Menampilkan cara lirik dalam aksara lain dinyanyikan, seperti romaji untuk Jepang atau pinyin untuk Tionghoa",
+  "@lyricsAiRomanizeSubtitle": {
+    "description": "Subtitle of the AI romanization switch"
+  },
+  "lyricsAiClearCache": "Hapus Terjemahan Tersimpan",
+  "@lyricsAiClearCache": {
+    "description": "AI translation settings action that deletes saved translations"
+  },
+  "lyricsAiClearCacheSubtitle": "{count, plural, =0{Tidak ada terjemahan tersimpan} =1{1 lagu} other{{count} lagu}}",
+  "@lyricsAiClearCacheSubtitle": {
+    "description": "Subtitle of the clear saved translations action",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lyricsAiClearCacheConfirm": "Hapus terjemahan tersimpan?",
+  "@lyricsAiClearCacheConfirm": {
+    "description": "Title of the confirmation before deleting saved AI translations"
+  },
+  "lyricsAiClearCacheMessage": "Lagu perlu diterjemahkan lagi, yang akan menggunakan kuota penyedia kamu.",
+  "@lyricsAiClearCacheMessage": {
+    "description": "Message of the confirmation before deleting saved AI translations"
+  },
+  "lyricsAiClearCacheDone": "Terjemahan tersimpan dihapus",
+  "@lyricsAiClearCacheDone": {
+    "description": "Snackbar after deleting saved AI translations"
+  },
+  "lyricsAiErrorNotConfigured": "Siapkan terjemahan AI di setelan Lirik terlebih dahulu",
+  "@lyricsAiErrorNotConfigured": {
+    "description": "AI translation error when no provider, key or model is set"
+  },
+  "lyricsAiErrorInvalidKey": "Penyedia tidak menerima kunci API",
+  "@lyricsAiErrorInvalidKey": {
+    "description": "AI translation error for a rejected API key"
+  },
+  "lyricsAiErrorRateLimited": "Penyedia sedang membatasi permintaan. Coba lagi sebentar lagi",
+  "@lyricsAiErrorRateLimited": {
+    "description": "AI translation error when the provider rate limits the requests"
+  },
+  "lyricsAiErrorQuota": "Akun penyedia kamu kehabisan kredit atau kuota",
+  "@lyricsAiErrorQuota": {
+    "description": "AI translation error for an exhausted quota or billing problem"
+  },
+  "lyricsAiErrorNetwork": "Tidak dapat menjangkau penyedia. Periksa koneksi kamu",
+  "@lyricsAiErrorNetwork": {
+    "description": "AI translation error when the provider cannot be reached"
+  },
+  "lyricsAiErrorTimeout": "Penyedia terlalu lama merespons",
+  "@lyricsAiErrorTimeout": {
+    "description": "AI translation error when a request times out"
+  },
+  "lyricsAiErrorModelNotFound": "Penyedia tidak menyediakan model ini",
+  "@lyricsAiErrorModelNotFound": {
+    "description": "AI translation error for an unknown model id"
+  },
+  "lyricsAiErrorRefused": "Model menolak menerjemahkan lirik ini",
+  "@lyricsAiErrorRefused": {
+    "description": "AI translation error when the model refuses the request"
+  },
+  "lyricsAiErrorTruncated": "Jawaban model terpotong. Coba model lain",
+  "@lyricsAiErrorTruncated": {
+    "description": "AI translation error when the reply hit the output limit"
+  },
+  "lyricsAiErrorBadResponse": "Jawaban model tidak dapat dibaca. Coba model lain",
+  "@lyricsAiErrorBadResponse": {
+    "description": "AI translation error when the reply is not the expected JSON"
+  },
+  "lyricsAiErrorService": "Penyedia mengalami masalah. Coba lagi nanti",
+  "@lyricsAiErrorService": {
+    "description": "AI translation error for other provider failures"
+  },
+  "lyricsAiErrorNoLyrics": "Lirik ini tidak ada yang bisa diterjemahkan",
+  "@lyricsAiErrorNoLyrics": {
+    "description": "AI translation error when the lyrics have no translatable lines"
   },
   "nowPlayingLibraryEmpty": "Koleksi Anda kosong",
   "@nowPlayingLibraryEmpty": {
@@ -6955,41 +7516,278 @@
     "description": "Empty state when track metadata cannot be loaded"
   },
   "linkDevicesTitle": "Perangkat",
+  "@linkDevicesTitle": {
+    "description": "Mornye Link: title and button tooltip of the phone sheet that controls the paired desktop app"
+  },
   "linkConnectionConnected": "Terhubung",
+  "@linkConnectionConnected": {
+    "description": "Mornye Link: the phone is connected to the paired desktop"
+  },
   "linkConnectionConnecting": "Menghubungkan",
+  "@linkConnectionConnecting": {
+    "description": "Mornye Link: the phone is connecting to the paired desktop"
+  },
   "linkConnectionDisconnected": "Tidak terhubung",
+  "@linkConnectionDisconnected": {
+    "description": "Mornye Link: the paired desktop cannot be reached"
+  },
   "linkThisPhone": "Ponsel ini",
+  "@linkThisPhone": {
+    "description": "Mornye Link: the phone's own row in the Devices sheet; choosing it plays music here again"
+  },
   "linkPlayingOn": "Diputar di {name}",
+  "@linkPlayingOn": {
+    "description": "Mornye Link: shown in the player while the paired desktop plays in the phone's place",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkDesktopDownloads": "Download di {name}",
+  "@linkDesktopDownloads": {
+    "description": "Mornye Link: heading of the paired desktop's download queue",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkHandoffStarted": "Diputar di {name}",
+  "@linkHandoffStarted": {
+    "description": "Mornye Link: the paired desktop took over the phone's queue",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkHandoffSending": "Mengirim lagu ini ke {name}...",
+  "@linkHandoffSending": {
+    "description": "Mornye Link: the phone uploads the current song, which the paired desktop lacks, before it plays there",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkHandoffMissing": "Diputar di {name}. Tidak ditemukan di sana: {titles}",
+  "@linkHandoffMissing": {
+    "description": "Mornye Link: the paired desktop took over the phone's queue but lacks some tracks, listed by title",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "titles": {
+        "type": "String"
+      }
+    }
+  },
   "linkHandoffNotFound": "{name} tidak punya satu pun lagu ini",
+  "@linkHandoffNotFound": {
+    "description": "Mornye Link: the paired desktop has none of the tracks in the phone's queue",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkHandoffNothingPlaying": "Tidak ada yang diputar di ponsel ini",
+  "@linkHandoffNothingPlaying": {
+    "description": "Mornye Link: Play on desktop needs a track playing on the phone"
+  },
   "linkContinueSkipped": "Tidak ada di ponsel ini: {titles}",
+  "@linkContinueSkipped": {
+    "description": "Mornye Link: tracks of the desktop queue the phone could not play, listed by title",
+    "placeholders": {
+      "titles": {
+        "type": "String"
+      }
+    }
+  },
   "linkContinueNotFound": "Tidak ada satu pun lagu ini di ponsel ini",
+  "@linkContinueNotFound": {
+    "description": "Mornye Link: the phone has none of the tracks of the desktop queue"
+  },
   "linkRequestFailed": "Tidak dapat menghubungi {name}",
+  "@linkRequestFailed": {
+    "description": "Mornye Link: a request to the paired desktop failed",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkDownloadOnDesktop": "Download di {name}",
+  "@linkDownloadOnDesktop": {
+    "description": "Mornye Link: queues a track, album or link for download in the paired desktop app",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkDownloadQueuedOnDesktop": "{count, plural, other{{count} lagu masuk antrean di {name}}}",
+  "@linkDownloadQueuedOnDesktop": {
+    "description": "Mornye Link: the paired desktop queued downloads",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkOpenOnDesktop": "Buka di {name}",
+  "@linkOpenOnDesktop": {
+    "description": "Mornye Link: opens a shared link in the paired desktop app",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkOpenedOnDesktop": "Dibuka di {name}",
+  "@linkOpenedOnDesktop": {
+    "description": "Mornye Link: the paired desktop opened the link",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkSendToDesktop": "Kirim ke {name}",
+  "@linkSendToDesktop": {
+    "description": "Mornye Link: action on a shared link that offers to open or download it on the paired desktop",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkSaveToPhone": "Simpan ke ponsel ini",
+  "@linkSaveToPhone": {
+    "description": "Mornye Link: downloads songs of the paired desktop's library into the phone's download folder"
+  },
   "linkSavingToPhone": "Menyimpan ke ponsel ini",
+  "@linkSavingToPhone": {
+    "description": "Mornye Link: title of the progress dialog while desktop songs are saved to the phone"
+  },
   "linkSavedToPhone": "{count, plural, other{{count} lagu disimpan ke ponsel ini}}",
+  "@linkSavedToPhone": {
+    "description": "Mornye Link: desktop songs were saved to the phone",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "linkSaveToPhoneFailed": "{count, plural, other{{count} lagu tidak dapat disimpan}}",
+  "@linkSaveToPhoneFailed": {
+    "description": "Mornye Link: some desktop songs could not be saved to the phone",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "linkSaveToPhoneCancelled": "Penyimpanan dihentikan",
+  "@linkSaveToPhoneCancelled": {
+    "description": "Mornye Link: the listener cancelled saving desktop songs to the phone"
+  },
   "linkTransferPhoneReceiving": "{count, plural, =1{Menyimpan {title} dari {name}} other{Menyimpan {count} lagu dari {name}}}",
+  "@linkTransferPhoneReceiving": {
+    "description": "Mornye Link: snackbar and notification when the phone starts copying songs from the paired computer into its download folder; title is the song's title when there is one song",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "title": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkTransferPhoneOffered": "{count, plural, =1{{name} mengirim {title} ke ponsel ini} other{{name} mengirim {count} lagu ke ponsel ini}}",
+  "@linkTransferPhoneOffered": {
+    "description": "Mornye Link: snackbar when the paired computer starts sending songs to the phone; title is the song's title when there is one song",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "title": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkTransferPhoneView": "Lihat",
+  "@linkTransferPhoneView": {
+    "description": "Mornye Link: snackbar action that opens the list of song transfers"
+  },
   "linkTransferPhoneWith": "Transfer dengan {name}",
+  "@linkTransferPhoneWith": {
+    "description": "Mornye Link: tooltip and sheet title of a playlist's button that sends its songs to the paired computer or saves the computer's songs to the phone",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkTransferPhoneNothing": "Tidak ada lagu ini di {name}",
+  "@linkTransferPhoneNothing": {
+    "description": "Mornye Link: Save to this phone found none of the chosen songs in the paired computer's library",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkSendSending": "{count, plural, =1{Mengirim {title} ke {name}} other{Mengirim {count} lagu ke {name}}}",
+  "@linkSendSending": {
+    "description": "Mornye Link: snackbar and notification when the phone starts copying its own songs to the paired computer; title is the song's title when there is one song",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "title": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkSendNothing": "Tidak ada lagu yang bisa dikirim ke {name}",
+  "@linkSendNothing": {
+    "description": "Mornye Link: none of the chosen songs is a file on this phone in a format the paired computer takes",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkDownloadStatusQueued": "Menunggu",
+  "@linkDownloadStatusQueued": {
+    "description": "Mornye Link: a download on the paired desktop has not started"
+  },
   "linkDownloadStatusDownloading": "Mendownload",
+  "@linkDownloadStatusDownloading": {
+    "description": "Mornye Link: a download on the paired desktop is running"
+  },
   "linkDownloadStatusDone": "Selesai",
+  "@linkDownloadStatusDone": {
+    "description": "Mornye Link: a download on the paired desktop finished"
+  },
   "linkDownloadStatusFailed": "Gagal",
+  "@linkDownloadStatusFailed": {
+    "description": "Mornye Link: a download on the paired desktop failed"
+  },
   "announcementUnableToOpenLink": "Tidak dapat membuka link. Coba lagi.",
   "@announcementUnableToOpenLink": {
     "description": "Snackbar shown when an announcement CTA link cannot be opened"
@@ -7087,6 +7885,10 @@
   "actionShuffle": "Acak",
   "@actionShuffle": {
     "description": "Tooltip for shuffle playback action"
+  },
+  "artistShuffleEmpty": "Belum ada lagu dari artis ini di Perpustakaan kamu",
+  "@artistShuffleEmpty": {
+    "description": "Snackbar when shuffling an artist with no songs in the Library"
   },
   "downloadPrimaryArtistOnlyOn": "Utama saja: Hidup",
   "@downloadPrimaryArtistOnlyOn": {
@@ -7396,6 +8198,16 @@
   "@trackOptionCopyTrackAndArtist": {
     "description": "Track menu action that copies the track title and artist"
   },
+  "trackOptionCopyLink": "Salin tautan {service}",
+  "@trackOptionCopyLink": {
+    "description": "Track menu action that copies the track's web link on its streaming service",
+    "placeholders": {
+      "service": {
+        "type": "String",
+        "description": "Streaming service name, such as Spotify"
+      }
+    }
+  },
   "metadataCopyValue": "Salin isi",
   "@metadataCopyValue": {
     "description": "Metadata menu action that copies only the selected value"
@@ -7423,11 +8235,20 @@
   "@mornyeFavorite": {
     "description": "Compact context menu action that adds a track to Loved"
   },
+  "mornyeGetInfo": "Dapatkan Info",
   "mornyeFavorited": "Terfavorit",
   "@mornyeFavorited": {
     "description": "Selected state of the compact favorite action"
   },
   "autoMixDescription": "Padukan musik dengan pencocokan bit dan penyesuaian tempo. Menggunakan crossfade bila beat tidak dapat dicocokkan.",
+  "gaplessPlayback": "Pemutaran tanpa jeda",
+  "@gaplessPlayback": {
+    "description": "Playback settings switch that starts the next song the moment one ends"
+  },
+  "gaplessPlaybackDescription": "Mulai lagu berikutnya tepat saat satu lagu berakhir, tanpa hening di antaranya. AutoMix menggantikannya saat aktif.",
+  "@gaplessPlaybackDescription": {
+    "description": "Subtitle of the Gapless playback switch"
+  },
   "playerCoverStyle": "Foto cover",
   "@playerCoverStyle": {
     "description": "Settings section choosing how the player shows cover art"
@@ -7447,6 +8268,14 @@
   "autoHideLyricsControlsDescription": "Sembunyikan kontrol player setelah 5 detik saat lirik terbuka. Nonaktifkan untuk mempertahankan tampilan saat ini",
   "@autoHideLyricsControlsDescription": {
     "description": "Subtitle explaining the five-second Now Playing lyrics timeout"
+  },
+  "compactPlayer": "Pemutar ringkas",
+  "@compactPlayer": {
+    "description": "Material player setting: idle lyrics shrink the player to a slim bar instead of hiding it"
+  },
+  "compactPlayerDescription": "Saat lirik dibiarkan, kecilkan pemutar menjadi bilah tipis agar lirik mendapat lebih banyak ruang. Ketuk untuk memunculkan kembali pemutar penuh",
+  "@compactPlayerDescription": {
+    "description": "Subtitle of the compact player setting"
   },
   "playerCoverStyleDefault": "Default",
   "@playerCoverStyleDefault": {
@@ -7488,6 +8317,8 @@
   "autoMixOff": "AutoMix mati",
   "autoplayOn": "Autoplay hidup",
   "autoplayOff": "Autoplay mati",
+  "queueAutoplay": "Putar Otomatis",
+  "queueAutoMix": "AutoMix",
   "autoplayFromLibrary": "Autoplay dari Koleksi Anda",
   "autoplayDescription": "Lanjutkan dengan lagu terkait dari Koleksi saat antrean berakhir.",
   "autoplayPersonalization": "Autoplay personal",
@@ -7497,14 +8328,68 @@
   "autoplayResetLearningConfirmMessage": "Autoplay akan melupakan apa yang dipelajari dari lagu yang kamu dengar dan lewati. Tindakan ini tidak bisa dibatalkan.",
   "autoplayResetLearningConfirm": "Reset",
   "autoplayLearningProgress": "Peringkat menyesuaikan denganmu setelah {minimum} lagu Autoplay ({count} sejauh ini)",
+  "@autoplayLearningProgress": {
+    "description": "How many Autoplay songs the listener has kept or skipped before ranking may learn from them",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "minimum": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
   "autoplayLearningWaiting": "Peringkat standar sampai ada lagu Autoplay terbaru yang kamu dengarkan dan yang kamu lewati",
+  "@autoplayLearningWaiting": {
+    "description": "Ranking cannot be checked yet because the latest Autoplay songs were all kept or all skipped"
+  },
   "autoplayLearningTuned": "Disesuaikan untukmu: akurasi {learned}% pada lagu terbarumu (standar {starting}%)",
+  "@autoplayLearningTuned": {
+    "description": "Autoplay uses learned ranking, which orders the latest kept and skipped songs better than the standard ranking",
+    "placeholders": {
+      "learned": {
+        "type": "int"
+      },
+      "starting": {
+        "type": "int"
+      }
+    }
+  },
   "autoplayLearningStandard": "Peringkat standar: penyesuaian tidak lebih akurat pada lagu terbarumu ({learned}% vs {starting}%)",
+  "@autoplayLearningStandard": {
+    "description": "Autoplay keeps the standard ranking because the learned one did not order the latest songs better",
+    "placeholders": {
+      "learned": {
+        "type": "int"
+      },
+      "starting": {
+        "type": "int"
+      }
+    }
+  },
   "songAnalysis": "Analisis lagu",
+  "@songAnalysis": {
+    "description": "Switch that analyzes how each Library song sounds, on the device, for Autoplay"
+  },
   "songAnalysisDescription": "Pelajari bunyi setiap lagu di Koleksi secara privat di perangkat ini, agar Autoplay memilih lagu yang terdengar seperti yang kamu putar dan menyambung dengan mulus.",
   "songAnalysisOnlyWhileCharging": "Hanya saat mengisi daya",
   "songAnalysisOnlyWhileChargingDescription": "Analisis Koleksi hanya saat ponsel ini mengisi daya. Lagu yang sedang diputar tetap dianalisis.",
   "songAnalysisProgress": "{analyzed} dari {total} lagu telah dianalisis",
+  "@songAnalysisProgress": {
+    "description": "How many Library songs song analysis has described so far",
+    "placeholders": {
+      "analyzed": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "total": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
   "songAnalysisClear": "Hapus analisis lagu",
   "songAnalysisClearConfirmTitle": "Hapus analisis lagu?",
   "songAnalysisClearConfirmMessage": "Autoplay akan melupakan bunyi lagu-lagumu. Selama analisis lagu aktif, Koleksi akan dianalisis ulang.",
@@ -7559,6 +8444,10 @@
   "@homeContinueListening": {
     "description": "Home section header for the track currently loaded in the player"
   },
+  "homeRecentlyPlayed": "Baru Diputar",
+  "@homeRecentlyPlayed": {
+    "description": "Mornye Home: heading of the shelf of what was played lately"
+  },
   "homeRecentlyAdded": "Baru ditambahkan",
   "@homeRecentlyAdded": {
     "description": "Home section header for the newest downloaded and scanned tracks"
@@ -7570,6 +8459,194 @@
   "homeShortcuts": "Pintasan",
   "@homeShortcuts": {
     "description": "Home section header for quick links to player tools"
+  },
+  "searchResults": "Hasil Pencarian",
+  "@searchResults": {
+    "description": "Heading of a mixed preview of search result types, without implying a relevance ranking"
+  },
+  "homeTopPicks": "Pilihan Teratas untuk Kamu",
+  "@homeTopPicks": {
+    "description": "Mornye Home: heading of the first shelf, the day's mixes shown as banners"
+  },
+  "homeMadeForYou": "Dibuat untuk Kamu",
+  "@homeMadeForYou": {
+    "description": "Mornye Home: small label on a mix banner"
+  },
+  "homeMixesForYou": "Mix untuk kamu",
+  "@homeMixesForYou": {
+    "description": "Home section header for daily mixes made from the user's own Library songs"
+  },
+  "homeMixFavoritesTitle": "Mix Favorit",
+  "@homeMixFavoritesTitle": {
+    "description": "Title of the daily mix of the user's most played songs and songs like them"
+  },
+  "homeMixGenreTitle": "Mix {genre}",
+  "@homeMixGenreTitle": {
+    "description": "Title of a daily mix of one genre from the user's Library, e.g. 'Hip-Hop Mix'",
+    "placeholders": {
+      "genre": {
+        "type": "String"
+      }
+    }
+  },
+  "homeMixArtistTitle": "Mix {artist}",
+  "@homeMixArtistTitle": {
+    "description": "Title of a daily mix built around one artist and similar songs from the user's Library",
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      }
+    }
+  },
+  "homeMixDecadeTitle": "Mix {decade}an",
+  "@homeMixDecadeTitle": {
+    "description": "Title of a daily mix of songs released in one decade, e.g. '2010s Mix'; decade is the decade's first year",
+    "placeholders": {
+      "decade": {
+        "type": "String"
+      }
+    }
+  },
+  "homeMixFreshTitle": "Mix Tambahan Baru",
+  "@homeMixFreshTitle": {
+    "description": "Title of the daily mix of songs added to the user's Library in the last month"
+  },
+  "homeMixRediscoverTitle": "Mix Temukan Kembali",
+  "@homeMixRediscoverTitle": {
+    "description": "Title of the daily mix of songs the user played often months ago but not lately"
+  },
+  "homeMixDiscoverTitle": "Mix Jelajahi",
+  "@homeMixDiscoverTitle": {
+    "description": "Title of the daily mix of Library songs the user has never played, from their favorite genres"
+  },
+  "homeMixArtistsOne": "{first}",
+  "@homeMixArtistsOne": {
+    "description": "Subtitle of a daily mix with one main artist, naming that artist",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      }
+    }
+  },
+  "homeMixArtistsTwo": "{first} dan {second}",
+  "@homeMixArtistsTwo": {
+    "description": "Subtitle of a daily mix with two main artists, e.g. 'Tyler, The Creator and Frank Ocean'",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      }
+    }
+  },
+  "homeMixArtistsMore": "{first}, {second}, dan lainnya",
+  "@homeMixArtistsMore": {
+    "description": "Subtitle of a daily mix with three or more main artists, naming the first two, e.g. 'Tyler, The Creator, Frank Ocean and more'",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      }
+    }
+  },
+  "homeMixGenreHipHop": "Hip-Hop",
+  "@homeMixGenreHipHop": {
+    "description": "Genre name used in a daily mix title such as 'Hip-Hop Mix'"
+  },
+  "homeMixGenreRnb": "R&B",
+  "@homeMixGenreRnb": {
+    "description": "Genre name used in a daily mix title such as 'R&B Mix'"
+  },
+  "homeMixGenrePop": "Pop",
+  "@homeMixGenrePop": {
+    "description": "Genre name used in a daily mix title such as 'Pop Mix'"
+  },
+  "homeMixGenreKpop": "K-Pop",
+  "@homeMixGenreKpop": {
+    "description": "Genre name (Korean pop) used in a daily mix title such as 'K-Pop Mix'"
+  },
+  "homeMixGenreJpop": "J-Pop",
+  "@homeMixGenreJpop": {
+    "description": "Genre name (Japanese pop, anime and related music) used in a daily mix title such as 'J-Pop Mix'"
+  },
+  "homeMixGenreRock": "Rock",
+  "@homeMixGenreRock": {
+    "description": "Genre name used in a daily mix title such as 'Rock Mix'"
+  },
+  "homeMixGenreMetal": "Metal",
+  "@homeMixGenreMetal": {
+    "description": "Genre name used in a daily mix title such as 'Metal Mix'"
+  },
+  "homeMixGenrePunk": "Punk",
+  "@homeMixGenrePunk": {
+    "description": "Genre name used in a daily mix title such as 'Punk Mix'"
+  },
+  "homeMixGenreIndie": "Indie & Alternatif",
+  "@homeMixGenreIndie": {
+    "description": "Genre name used in a daily mix title such as 'Indie & Alternative Mix'"
+  },
+  "homeMixGenreElectronic": "Elektronik",
+  "@homeMixGenreElectronic": {
+    "description": "Genre name used in a daily mix title such as 'Electronic Mix'"
+  },
+  "homeMixGenreChill": "Chill & Lo-Fi",
+  "@homeMixGenreChill": {
+    "description": "Genre name (ambient, lo-fi and relaxing music) used in a daily mix title such as 'Chill & Lo-Fi Mix'"
+  },
+  "homeMixGenreJazz": "Jazz",
+  "@homeMixGenreJazz": {
+    "description": "Genre name used in a daily mix title such as 'Jazz Mix'"
+  },
+  "homeMixGenreBlues": "Blues",
+  "@homeMixGenreBlues": {
+    "description": "Genre name used in a daily mix title such as 'Blues Mix'"
+  },
+  "homeMixGenreClassical": "Klasik",
+  "@homeMixGenreClassical": {
+    "description": "Genre name used in a daily mix title such as 'Classical Mix'"
+  },
+  "homeMixGenreSoundtrack": "Soundtrack",
+  "@homeMixGenreSoundtrack": {
+    "description": "Genre name (film, game and TV music) used in a daily mix title such as 'Soundtrack Mix'"
+  },
+  "homeMixGenreCountry": "Country",
+  "@homeMixGenreCountry": {
+    "description": "Genre name used in a daily mix title such as 'Country Mix'"
+  },
+  "homeMixGenreFolk": "Folk & Akustik",
+  "@homeMixGenreFolk": {
+    "description": "Genre name used in a daily mix title such as 'Folk & Acoustic Mix'"
+  },
+  "homeMixGenreLatin": "Latin",
+  "@homeMixGenreLatin": {
+    "description": "Genre name used in a daily mix title such as 'Latin Mix'"
+  },
+  "homeMixGenreReggae": "Reggae",
+  "@homeMixGenreReggae": {
+    "description": "Genre name used in a daily mix title such as 'Reggae Mix'"
+  },
+  "homeMixGenreAfro": "Afrobeats",
+  "@homeMixGenreAfro": {
+    "description": "Genre name used in a daily mix title such as 'Afrobeats Mix'"
+  },
+  "homeMixGenreGospel": "Gospel & Rohani",
+  "@homeMixGenreGospel": {
+    "description": "Genre name (Christian music) used in a daily mix title such as 'Gospel & Worship Mix'"
+  },
+  "homeMixGenreDangdut": "Dangdut",
+  "@homeMixGenreDangdut": {
+    "description": "Genre name (Indonesian popular music) used in a daily mix title such as 'Dangdut Mix'"
+  },
+  "homeMixUpdatedDaily": "Dibuat dari Perpustakaan kamu, diperbarui setiap hari",
+  "@homeMixUpdatedDaily": {
+    "description": "Note in a daily mix's header explaining where its songs come from"
+  },
+  "homeMixSaveAsPlaylist": "Simpan sebagai playlist",
+  "@homeMixSaveAsPlaylist": {
+    "description": "Action that saves a daily mix's songs into one of the user's playlists"
   },
   "artistUpcomingConcerts": "Konser Mendatang",
   "artistAllUpcomingConcerts": "Semua Konser Mendatang",
@@ -7871,6 +8948,24 @@
   "@snackbarPlaybackMuted": {
     "description": "Shown after mute automation pauses playback; another explicit play request can override the pause."
   },
+  "snackbarPlaybackFormatUnsupported": "Format ini tidak dapat diputar di perangkat ini: {format}",
+  "@snackbarPlaybackFormatUnsupported": {
+    "description": "Shown when the player cannot decode a song and stops on it. format is a file format name such as APE or WavPack.",
+    "placeholders": {
+      "format": {
+        "type": "String"
+      }
+    }
+  },
+  "snackbarPlaybackFormatUnsupportedSkipped": "Format ini tidak dapat diputar di perangkat ini: {format}. Memutar lagu berikutnya.",
+  "@snackbarPlaybackFormatUnsupportedSkipped": {
+    "description": "Shown when the player cannot decode a song and continues with the next one in the queue. format is a file format name such as APE or WavPack.",
+    "placeholders": {
+      "format": {
+        "type": "String"
+      }
+    }
+  },
   "playbackPauseOnMuteDescription": "Jeda saat volume media nol dan lanjutkan saat dinaikkan. Jeda manual tetap dihormati. Hanya untuk keluaran audio standar.",
   "playbackOnHeadphonesConnected": "Putar saat earphone terhubung",
   "playbackOnHeadphonesConnectedDescription": "Lanjutkan lagu saat earphone kabel atau Bluetooth terhubung. Pemutaran dijeda saat dilepas. Hanya untuk pemutar bawaan.",
@@ -7983,6 +9078,15 @@
   "audioInfoLocationLocal": "Penyimpanan perangkat",
   "audioInfoLocationShared": "Folder bersama",
   "audioInfoLocationNetwork": "Penyimpanan jaringan",
+  "audioInfoLocationLink": "{device} lewat Mornye Link",
+  "@audioInfoLocationLink": {
+    "description": "Audio info location of a song played from a paired computer or phone over Mornye Link; device is that device's name",
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
   "audioInfoPcmRate": "Data rate tanpa kompresi",
   "audioInfoFrequencyRange": "Rentang frekuensi",
   "audioInfoFrequencyRangeValue": "Hingga {frequency} (Nyquist)",
@@ -8033,6 +9137,8 @@
   "audioInfoBitPerfect": "Bit-perfect",
   "audioInfoBitPerfectActive": "Ya, sampel tidak diubah",
   "audioInfoBitPerfectNo": "Tidak, dicampur oleh sistem",
+  "audioInfoBitPerfectUnverified": "Belum diverifikasi",
+  "audioInfoBitPerfectProcessed": "Tidak, pemrosesan audio aktif",
   "audioInfoDevice": "Perangkat",
   "audioInfoDeviceType": "{type, select, speaker{Speaker ponsel} earpiece{Speaker telepon} wired_headphones{Headphone kabel} wired_headset{Headset kabel} line{Line out} bluetooth{Bluetooth} bluetooth_le{Bluetooth LE Audio} usb{Audio USB} usb_headset{Headset USB} hdmi{HDMI} dock{Dock} cast{Cast} hearing_aid{Alat bantu dengar} airplay{AirPlay} car{Audio mobil} other{Lainnya}}",
   "@audioInfoDeviceType": {
@@ -8045,6 +9151,9 @@
   "audioInfoOutputRate": "Sample rate output",
   "audioInfoOutputFormat": "Format output",
   "audioInfoBluetoothFormat": "Format codec Bluetooth",
+  "@audioInfoBluetoothFormat": {
+    "description": "Negotiated Bluetooth transport format, separate from Android PCM mixer properties"
+  },
   "audioInfoAndroidNotReported": "Tidak dilaporkan oleh Android",
   "audioInfoBluetoothUnavailable": "Tidak tersedia untuk aplikasi ini",
   "audioInfoBluetoothUnavailableHint": "Android dapat menampilkan codec aktif di pengaturan Bluetooth tanpa menyediakan informasinya ke Mornye. Codec ini terpisah dari format file lagu.",
@@ -8072,13 +9181,43 @@
   "lyricsTextSize": "Ukuran teks lirik",
   "lyricsTextPreview": "Ikuti setiap baris lagu favoritmu",
   "lyricsBlur": "Blur lirik",
+  "@lyricsBlur": {
+    "description": "Mornye setting: how strongly lyric lines around the current one are blurred"
+  },
   "lyricsBlurSubtitle": "Seberapa samar baris di sekitar baris yang sedang diputar",
   "lyricsBlurOff": "Mati",
+  "@lyricsBlurOff": {
+    "description": "Value of the lyrics blur slider at zero"
+  },
   "lyricsOffset": "Waktu lirik",
+  "@lyricsOffset": {
+    "description": "Setting: move synced lyrics earlier or later than playback"
+  },
   "lyricsOffsetSubtitle": "Tampilkan lirik tersinkron lebih lambat atau lebih cepat, misalnya saat audio Bluetooth tertunda",
   "lyricsOffsetNone": "Sinkron",
+  "@lyricsOffsetNone": {
+    "description": "Value of the lyrics timing slider at zero"
+  },
   "lyricsOffsetLater": "{seconds} dtk lebih lambat",
+  "@lyricsOffsetLater": {
+    "description": "Value of the lyrics timing slider when lyrics follow playback late",
+    "placeholders": {
+      "seconds": {
+        "type": "String",
+        "example": "0.3"
+      }
+    }
+  },
   "lyricsOffsetEarlier": "{seconds} dtk lebih cepat",
+  "@lyricsOffsetEarlier": {
+    "description": "Value of the lyrics timing slider when lyrics run ahead of playback",
+    "placeholders": {
+      "seconds": {
+        "type": "String",
+        "example": "0.3"
+      }
+    }
+  },
   "appCrashTitle": "Aplikasi sebelumnya mengalami crash",
   "appAnrTitle": "Aplikasi sebelumnya berhenti merespons",
   "@appAnrTitle": {
@@ -8210,6 +9349,364 @@
   "@desktopDownloadsCancel": {
     "description": "Tooltip of the button that cancels one download in the desktop downloads popover"
   },
+  "linkDesktopSettingsTitle": "Mornye di ponsel",
+  "@linkDesktopSettingsTitle": {
+    "description": "Desktop Settings page that shares this computer's library with the Mornye phone app over the local network"
+  },
+  "linkDesktopSettingsSubtitle": "Putar Library dan kendalikan pemutaran dari ponsel",
+  "@linkDesktopSettingsSubtitle": {
+    "description": "Subtitle of the Mornye on your phone entry in desktop Settings"
+  },
+  "linkDesktopEnableTitle": "Bagikan ke Mornye di ponsel",
+  "@linkDesktopEnableTitle": {
+    "description": "Switch that turns on the local server phones connect to"
+  },
+  "linkDesktopEnableSubtitle": "Ponsel dapat menjelajah, memutar, dan download melalui komputer ini di jaringan lokal",
+  "@linkDesktopEnableSubtitle": {
+    "description": "Subtitle of the switch that shares the library with phones, while it is off"
+  },
+  "linkDesktopStatusStarting": "Memulai",
+  "@linkDesktopStatusStarting": {
+    "description": "Status of the phone link server while it starts"
+  },
+  "linkDesktopStatusRunning": "Aktif, {count, plural, =0{tidak ada ponsel terhubung} other{{count} ponsel terhubung}}",
+  "@linkDesktopStatusRunning": {
+    "description": "Status of the phone link server while it runs, with the number of connected phones",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "linkDesktopStatusFailed": "Tidak dapat dimulai: {error}",
+  "@linkDesktopStatusFailed": {
+    "description": "Status of the phone link server when it failed to start",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "linkDesktopFirewallHint": "Komputer mungkin bertanya apakah Mornye boleh menerima koneksi jaringan masuk. Izinkan agar ponsel dapat terhubung.",
+  "@linkDesktopFirewallHint": {
+    "description": "Hint shown while the phone link server is on, about the operating system firewall prompt"
+  },
+  "linkDesktopSectionComputer": "Komputer ini",
+  "@linkDesktopSectionComputer": {
+    "description": "Section of the phone link settings about this computer's name and address"
+  },
+  "linkDesktopDeviceName": "Nama",
+  "@linkDesktopDeviceName": {
+    "description": "Row and field label for the name phones see for this computer"
+  },
+  "linkDesktopDeviceNameHint": "Ponsel menampilkan nama ini saat menemukan komputer ini",
+  "@linkDesktopDeviceNameHint": {
+    "description": "Helper text of the field that renames this computer for phones"
+  },
+  "linkDesktopAddress": "Alamat",
+  "@linkDesktopAddress": {
+    "description": "Row that shows the network addresses phones and Subsonic apps connect to"
+  },
+  "linkDesktopSecurityCode": "Kode keamanan",
+  "@linkDesktopSecurityCode": {
+    "description": "Row that shows the short certificate fingerprint phones compare while pairing"
+  },
+  "linkDesktopSecurityCodeHint": "Ponsel menampilkan kode yang sama saat dipasangkan",
+  "@linkDesktopSecurityCodeHint": {
+    "description": "Subtitle explaining the security code row"
+  },
+  "linkDesktopCatalogSongs": "{count} lagu dibagikan",
+  "@linkDesktopCatalogSongs": {
+    "description": "How many Library songs phones can see",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "linkDesktopSectionPhones": "Ponsel",
+  "@linkDesktopSectionPhones": {
+    "description": "Section of the phone link settings that lists paired phones"
+  },
+  "linkDesktopPairPhone": "Pasangkan ponsel",
+  "@linkDesktopPairPhone": {
+    "description": "Row and dialog title that shows a code to pair a phone with this computer"
+  },
+  "linkDesktopPairPhoneSubtitle": "Tampilkan kode untuk dimasukkan di ponsel",
+  "@linkDesktopPairPhoneSubtitle": {
+    "description": "Subtitle of the Pair a phone row"
+  },
+  "linkDesktopNoDevices": "Belum ada ponsel yang dipasangkan",
+  "@linkDesktopNoDevices": {
+    "description": "Shown in the paired phones list when it is empty"
+  },
+  "linkDesktopDeviceConnected": "Terhubung",
+  "@linkDesktopDeviceConnected": {
+    "description": "Status of a paired phone that is connected now"
+  },
+  "linkDesktopDeviceLastSeen": "Terakhir terlihat {date}",
+  "@linkDesktopDeviceLastSeen": {
+    "description": "Status of a paired phone that is not connected",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "linkDesktopDeviceNeverSeen": "Belum pernah terhubung",
+  "@linkDesktopDeviceNeverSeen": {
+    "description": "Status of a paired device that never connected"
+  },
+  "linkDesktopSubsonicApp": "Aplikasi Subsonic",
+  "@linkDesktopSubsonicApp": {
+    "description": "Label of a paired device that is a third-party Subsonic app"
+  },
+  "linkDesktopRevoke": "Hapus",
+  "@linkDesktopRevoke": {
+    "description": "Tooltip and confirm button that removes a paired phone or Subsonic app"
+  },
+  "linkDesktopRevokeTitle": "Hapus {name}?",
+  "@linkDesktopRevokeTitle": {
+    "description": "Title of the dialog that confirms removing a paired device",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "linkDesktopRevokeMessage": "Perangkat ini harus dipasangkan lagi sebelum dapat terhubung ke komputer ini.",
+  "@linkDesktopRevokeMessage": {
+    "description": "Message of the dialog that confirms removing a paired device"
+  },
+  "linkDesktopRevoked": "{name} dihapus",
+  "@linkDesktopRevoked": {
+    "description": "Snackbar after removing a paired device",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "linkDesktopSectionOtherApps": "Aplikasi lain",
+  "@linkDesktopSectionOtherApps": {
+    "description": "Section of the phone link settings for third-party Subsonic apps"
+  },
+  "linkDesktopAddSubsonicApp": "Tambah aplikasi Subsonic lain",
+  "@linkDesktopAddSubsonicApp": {
+    "description": "Row and dialog title that creates a key for a third-party Subsonic app"
+  },
+  "linkDesktopAddSubsonicAppSubtitle": "Buat kunci untuk pemutar Subsonic di perangkat lain",
+  "@linkDesktopAddSubsonicAppSubtitle": {
+    "description": "Subtitle of the Add another Subsonic app row"
+  },
+  "linkDesktopAppName": "Nama aplikasi",
+  "@linkDesktopAppName": {
+    "description": "Field label for the name of a third-party Subsonic app"
+  },
+  "linkDesktopCreateKey": "Buat kunci",
+  "@linkDesktopCreateKey": {
+    "description": "Button that creates a key for a third-party Subsonic app"
+  },
+  "linkDesktopAppKeyTitle": "Hubungkan {name}",
+  "@linkDesktopAppKeyTitle": {
+    "description": "Title of the dialog that shows the details for a new Subsonic app key",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "linkDesktopAppKeyMessage": "Masukkan detail ini di aplikasi. Kunci hanya ditampilkan sekarang.",
+  "@linkDesktopAppKeyMessage": {
+    "description": "Message of the dialog that shows a new Subsonic app key"
+  },
+  "linkDesktopServerAddress": "Alamat server",
+  "@linkDesktopServerAddress": {
+    "description": "Label of the server address a Subsonic app connects to"
+  },
+  "linkDesktopUsername": "Nama pengguna",
+  "@linkDesktopUsername": {
+    "description": "Label of the username a Subsonic app uses"
+  },
+  "linkDesktopApiKey": "Kata sandi atau kunci API",
+  "@linkDesktopApiKey": {
+    "description": "Label of the key a Subsonic app uses as its password or API key"
+  },
+  "linkDesktopCopy": "Salin {label}",
+  "@linkDesktopCopy": {
+    "description": "Tooltip of a copy button next to a value",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "linkDesktopPairInstructions": "Buka Mornye di ponsel, pilih komputer ini, lalu masukkan kode ini.",
+  "@linkDesktopPairInstructions": {
+    "description": "Instructions in the pairing dialog above the code"
+  },
+  "linkDesktopPairCheckCode": "Pastikan ponsel menampilkan kode keamanan {code}.",
+  "@linkDesktopPairCheckCode": {
+    "description": "Line in the pairing dialog asking to compare the short certificate fingerprint",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "linkDesktopPairExpires": "Kode berakhir dalam {time}",
+  "@linkDesktopPairExpires": {
+    "description": "Countdown in the pairing dialog, as minutes and seconds",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "linkDesktopPaired": "Terpasang dengan {name}",
+  "@linkDesktopPaired": {
+    "description": "Snackbar after a phone paired",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "linkDesktopPairExpired": "Kode sudah berakhir. Pasangkan lagi untuk mendapatkan kode baru.",
+  "@linkDesktopPairExpired": {
+    "description": "Snackbar when the pairing code expired"
+  },
+  "linkDesktopPairAttempts": "Terlalu banyak kode salah. Pasangkan lagi untuk mendapatkan kode baru.",
+  "@linkDesktopPairAttempts": {
+    "description": "Snackbar when pairing ended after too many wrong codes"
+  },
+  "linkDesktopPairFailed": "Tidak dapat memulai pemasangan",
+  "@linkDesktopPairFailed": {
+    "description": "Snackbar when the pairing code could not be created"
+  },
+  "linkDesktopDevicesTitle": "Ponsel",
+  "@linkDesktopDevicesTitle": {
+    "description": "Tooltip of the player bar button and title of its popover that list connected phones"
+  },
+  "linkDesktopPhoneNothingPlaying": "Tidak ada yang diputar",
+  "@linkDesktopPhoneNothingPlaying": {
+    "description": "Shown for a connected phone that plays nothing"
+  },
+  "linkDesktopContinueOnPhone": "Lanjutkan di ponsel",
+  "@linkDesktopContinueOnPhone": {
+    "description": "Button that moves the desktop queue and position to a phone and pauses the desktop"
+  },
+  "linkDesktopOpenOnPhone": "Buka link di ponsel",
+  "@linkDesktopOpenOnPhone": {
+    "description": "Button that sends a link to a phone to open"
+  },
+  "linkDesktopOpenLinkTitle": "Buka link di {name}",
+  "@linkDesktopOpenLinkTitle": {
+    "description": "Title of the dialog that sends a link to a phone",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "linkDesktopOpenLinkLabel": "Link",
+  "@linkDesktopOpenLinkLabel": {
+    "description": "Field label for the link to open on a phone"
+  },
+  "linkDesktopOpen": "Buka",
+  "@linkDesktopOpen": {
+    "description": "Button that sends the link to the phone"
+  },
+  "linkDesktopSentToPhone": "Terkirim ke {name}",
+  "@linkDesktopSentToPhone": {
+    "description": "Snackbar after something was sent to a phone",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "linkDesktopNotDelivered": "Ponsel tidak menerimanya",
+  "@linkDesktopNotDelivered": {
+    "description": "Snackbar when a message could not reach a phone"
+  },
+  "linkDesktopNothingToContinue": "Tidak ada yang diputar di komputer ini",
+  "@linkDesktopNothingToContinue": {
+    "description": "Snackbar when Continue on phone is used without a current song"
+  },
+  "linkTransferDesktopSendTo": "Kirim ke {name}",
+  "@linkTransferDesktopSendTo": {
+    "description": "Mornye Link desktop: song menu action that copies this computer's songs to the connected phone {name}",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "linkTransferDesktopSaveHere": "Simpan ke komputer ini",
+  "@linkTransferDesktopSaveHere": {
+    "description": "Mornye Link desktop: song menu action that copies a connected phone's songs into this computer's download folder"
+  },
+  "linkTransferDesktopSendingSong": "Mengirim \"{title}\" ke {name}",
+  "@linkTransferDesktopSendingSong": {
+    "description": "Mornye Link desktop: snackbar when one song starts copying to the phone {name}",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "linkTransferDesktopSendingSongs": "{count, plural, other{Mengirim {count} lagu ke {name}}}",
+  "@linkTransferDesktopSendingSongs": {
+    "description": "Mornye Link desktop: snackbar when songs start copying to the phone {name}",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "linkTransferDesktopReceivingSong": "Menerima \"{title}\" dari {name}",
+  "@linkTransferDesktopReceivingSong": {
+    "description": "Mornye Link desktop: snackbar when one song of the phone {name} starts copying to this computer",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "linkTransferDesktopReceivingSongs": "{count, plural, other{Menerima {count} lagu dari {name}}}",
+  "@linkTransferDesktopReceivingSongs": {
+    "description": "Mornye Link desktop: snackbar when songs of the phone {name} start copying to this computer",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "linkTransferDesktopView": "Lihat",
+  "@linkTransferDesktopView": {
+    "description": "Mornye Link desktop: snackbar action that opens the list of song transfers"
+  },
+  "linkTransferDesktopNothingToSend": "Lagu-lagu ini tidak bisa dikirim sekarang",
+  "@linkTransferDesktopNothingToSend": {
+    "description": "Mornye Link desktop: snackbar when Send to phone finds no song file on this computer to send"
+  },
+  "linkTransferDesktopNothingToSave": "Lagu-lagu ini tidak bisa disimpan sekarang",
+  "@linkTransferDesktopNothingToSave": {
+    "description": "Mornye Link desktop: snackbar when Save to this computer finds no song of a connected phone"
+  },
   "desktopScrollBack": "Gulir ke belakang",
   "@desktopScrollBack": {
     "description": "Tooltip of the desktop button that scrolls a horizontal shelf of albums or artists back"
@@ -8242,183 +9739,738 @@
   "@desktopShortcutToggleSidebar": {
     "description": "Keyboard Shortcuts row for the shortcut that collapses or expands the desktop sidebar"
   },
-  "libraryFolders": "Folder",
-  "libraryFolderCount": "{count, plural, =1{1 folder} other{{count} folder}}",
-  "libraryFoldersEmptyTitle": "Belum ada folder",
-  "libraryFoldersEmptyMessage": "Unduh lagu atau tambahkan folder musik di setelan Koleksi Lokal untuk menjelajahinya per folder.",
-  "libraryFolderMissing": "Folder ini tidak ada lagi di Koleksi",
-  "libraryFoldersLoadFailed": "Tidak dapat membaca folder",
-  "linkDesktopSettingsTitle": "Mornye di ponsel",
-  "linkDesktopSettingsSubtitle": "Putar Library dan kendalikan pemutaran dari ponsel",
-  "linkDesktopEnableTitle": "Bagikan ke Mornye di ponsel",
-  "linkDesktopEnableSubtitle": "Ponsel dapat menjelajah, memutar, dan download melalui komputer ini di jaringan lokal",
-  "linkDesktopStatusStarting": "Memulai",
-  "linkDesktopStatusRunning": "Aktif, {count, plural, =0{tidak ada ponsel terhubung} other{{count} ponsel terhubung}}",
-  "linkDesktopStatusFailed": "Tidak dapat dimulai: {error}",
-  "linkDesktopFirewallHint": "Komputer mungkin bertanya apakah Mornye boleh menerima koneksi jaringan masuk. Izinkan agar ponsel dapat terhubung.",
-  "linkDesktopSectionComputer": "Komputer ini",
-  "linkDesktopDeviceName": "Nama",
-  "linkDesktopDeviceNameHint": "Ponsel menampilkan nama ini saat menemukan komputer ini",
-  "linkDesktopAddress": "Alamat",
-  "linkDesktopSecurityCode": "Kode keamanan",
-  "linkDesktopSecurityCodeHint": "Ponsel menampilkan kode yang sama saat dipasangkan",
-  "linkDesktopCatalogSongs": "{count} lagu dibagikan",
-  "linkDesktopSectionPhones": "Ponsel",
-  "linkDesktopPairPhone": "Pasangkan ponsel",
-  "linkDesktopPairPhoneSubtitle": "Tampilkan kode untuk dimasukkan di ponsel",
-  "linkDesktopNoDevices": "Belum ada ponsel yang dipasangkan",
-  "linkDesktopDeviceConnected": "Terhubung",
-  "linkDesktopDeviceLastSeen": "Terakhir terlihat {date}",
-  "linkDesktopDeviceNeverSeen": "Belum pernah terhubung",
-  "linkDesktopSubsonicApp": "Aplikasi Subsonic",
-  "linkDesktopRevoke": "Hapus",
-  "linkDesktopRevokeTitle": "Hapus {name}?",
-  "linkDesktopRevokeMessage": "Perangkat ini harus dipasangkan lagi sebelum dapat terhubung ke komputer ini.",
-  "linkDesktopRevoked": "{name} dihapus",
-  "linkDesktopSectionOtherApps": "Aplikasi lain",
-  "linkDesktopAddSubsonicApp": "Tambah aplikasi Subsonic lain",
-  "linkDesktopAddSubsonicAppSubtitle": "Buat kunci untuk pemutar Subsonic di perangkat lain",
-  "linkDesktopAppName": "Nama aplikasi",
-  "linkDesktopCreateKey": "Buat kunci",
-  "linkDesktopAppKeyTitle": "Hubungkan {name}",
-  "linkDesktopAppKeyMessage": "Masukkan detail ini di aplikasi. Kunci hanya ditampilkan sekarang.",
-  "linkDesktopServerAddress": "Alamat server",
-  "linkDesktopUsername": "Nama pengguna",
-  "linkDesktopApiKey": "Kata sandi atau kunci API",
-  "linkDesktopCopy": "Salin {label}",
-  "linkDesktopPairInstructions": "Buka Mornye di ponsel, pilih komputer ini, lalu masukkan kode ini.",
-  "linkDesktopPairCheckCode": "Pastikan ponsel menampilkan kode keamanan {code}.",
-  "linkDesktopPairExpires": "Kode berakhir dalam {time}",
-  "linkDesktopPaired": "Terpasang dengan {name}",
-  "linkDesktopPairExpired": "Kode sudah berakhir. Pasangkan lagi untuk mendapatkan kode baru.",
-  "linkDesktopPairAttempts": "Terlalu banyak kode salah. Pasangkan lagi untuk mendapatkan kode baru.",
-  "linkDesktopPairFailed": "Tidak dapat memulai pemasangan",
-  "linkDesktopDevicesTitle": "Ponsel",
-  "linkDesktopPhoneNothingPlaying": "Tidak ada yang diputar",
-  "linkDesktopContinueOnPhone": "Lanjutkan di ponsel",
-  "linkDesktopOpenOnPhone": "Buka link di ponsel",
-  "linkDesktopOpenLinkTitle": "Buka link di {name}",
-  "linkDesktopOpenLinkLabel": "Link",
-  "linkDesktopOpen": "Buka",
-  "linkDesktopSentToPhone": "Terkirim ke {name}",
-  "linkDesktopNotDelivered": "Ponsel tidak menerimanya",
-  "linkDesktopNothingToContinue": "Tidak ada yang diputar di komputer ini",
-  "linkTransferDesktopSendTo": "Kirim ke {name}",
-  "linkTransferDesktopSaveHere": "Simpan ke komputer ini",
-  "linkTransferDesktopSendingSong": "Mengirim \"{title}\" ke {name}",
-  "linkTransferDesktopSendingSongs": "{count, plural, other{Mengirim {count} lagu ke {name}}}",
-  "linkTransferDesktopReceivingSong": "Menerima \"{title}\" dari {name}",
-  "linkTransferDesktopReceivingSongs": "{count, plural, other{Menerima {count} lagu dari {name}}}",
-  "linkTransferDesktopView": "Lihat",
-  "linkTransferDesktopNothingToSend": "Lagu-lagu ini tidak bisa dikirim sekarang",
-  "linkTransferDesktopNothingToSave": "Lagu-lagu ini tidak bisa disimpan sekarang",
   "linkSettingsTitle": "Mornye di komputer Anda",
+  "@linkSettingsTitle": {
+    "description": "Phone Settings entry that pairs the phone with the Mornye desktop app on the local network"
+  },
   "linkSettingsSubtitle": "Putar dan kendalikan pustaka komputer Anda",
+  "@linkSettingsSubtitle": {
+    "description": "Subtitle of the Mornye on your computer entry in phone Settings"
+  },
   "linkPageTitle": "Komputer",
+  "@linkPageTitle": {
+    "description": "Title of the page listing computers running Mornye that the phone can pair with; kept short for the large title"
+  },
   "linkPageDescription": "Pasangkan dengan Mornye di komputer Anda untuk memutar pustakanya di ponsel ini dan mengendalikan yang diputarnya. Kedua perangkat harus berada di jaringan yang sama.",
+  "@linkPageDescription": {
+    "description": "Introduction at the top of the computers page"
+  },
   "linkPairedSection": "Komputer terpasang",
+  "@linkPairedSection": {
+    "description": "Section header for computers this phone is paired with"
+  },
   "linkPhoneSection": "Ponsel ini",
+  "@linkPhoneSection": {
+    "description": "Section header for what this phone shares with and how it follows its paired computer"
+  },
   "linkShareSongsTitle": "Tampilkan lagu di komputer",
+  "@linkShareSongsTitle": {
+    "description": "Switch title: this phone's songs appear in the paired computer's Library"
+  },
   "linkShareSongsSubtitle": "Lagu di ponsel ini muncul di Library komputer dan bisa diputar di sana selama ponsel ini terhubung",
+  "@linkShareSongsSubtitle": {
+    "description": "Switch subtitle for showing this phone's songs on the computer"
+  },
   "linkFollowDesktopTitle": "Ikuti pemutaran komputer",
+  "@linkFollowDesktopTitle": {
+    "description": "Switch title: the phone's player shows the computer when the computer starts playing"
+  },
   "linkFollowDesktopSubtitle": "Saat komputer mulai memutar, ponsel ini menampilkan dan mengendalikannya",
+  "@linkFollowDesktopSubtitle": {
+    "description": "Switch subtitle for following the computer's playback"
+  },
   "linkNearbySection": "Di jaringan ini",
+  "@linkNearbySection": {
+    "description": "Section header for computers running Mornye found on the local network"
+  },
   "linkSearching": "Mencari komputer...",
+  "@linkSearching": {
+    "description": "Row shown while the phone searches the local network for computers"
+  },
   "linkNoneFoundTitle": "Tidak ada komputer ditemukan",
+  "@linkNoneFoundTitle": {
+    "description": "Row shown when the phone is not searching and found no computer"
+  },
   "linkNoneFound": "Buka Mornye di komputer Anda dan aktifkan Bagikan dengan Mornye di ponsel Anda di pengaturannya.",
+  "@linkNoneFound": {
+    "description": "Hint under the search row when no computer was found yet; Share with Mornye on your phone is the name of the desktop setting"
+  },
   "linkAddManually": "Tambah lewat alamat",
+  "@linkAddManually": {
+    "description": "Button and dialog title for pairing with a computer by typing its address and port"
+  },
   "linkManualHost": "Alamat komputer",
+  "@linkManualHost": {
+    "description": "Field label for the computer's IP address or host name"
+  },
   "linkManualPort": "Port",
+  "@linkManualPort": {
+    "description": "Field label for the network port of the Mornye desktop server"
+  },
   "linkManualMessage": "Mornye di komputer Anda menampilkan alamat dan port di tempat Anda mengaktifkan berbagi.",
+  "@linkManualMessage": {
+    "description": "Explains where to find the address and port to type"
+  },
   "linkContinue": "Lanjutkan",
+  "@linkContinue": {
+    "description": "Dialog action that continues to the PIN step after typing an address"
+  },
   "linkStateConnected": "Terhubung",
+  "@linkStateConnected": {
+    "description": "Status of the paired computer that is connected"
+  },
   "linkStateConnecting": "Menghubungkan...",
+  "@linkStateConnecting": {
+    "description": "Status of the paired computer while the phone connects to it"
+  },
   "linkStateDisconnected": "Tidak terhubung",
+  "@linkStateDisconnected": {
+    "description": "Status of the paired computer when it cannot be reached"
+  },
   "linkStateInactive": "Ketuk untuk memakai komputer ini",
+  "@linkStateInactive": {
+    "description": "Status of a paired computer other than the one in use; tapping it makes it the one in use"
+  },
   "linkActive": "Dipakai",
+  "@linkActive": {
+    "description": "Label next to the paired computer the phone currently uses, shown when several are paired"
+  },
   "linkForget": "Lupakan",
+  "@linkForget": {
+    "description": "Action that unpairs a computer from this phone"
+  },
   "linkForgetTitle": "Lupakan {name}?",
+  "@linkForgetTitle": {
+    "description": "Title of the dialog confirming that a paired computer is forgotten",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkForgetMessage": "Ponsel ini berhenti terhubung ke komputer tersebut. Anda dapat memasangkannya lagi nanti.",
+  "@linkForgetMessage": {
+    "description": "Explanation in the forget computer dialog"
+  },
   "linkForgetRemoveLibrary": "Hapus juga musiknya dari Pustaka",
+  "@linkForgetRemoveLibrary": {
+    "description": "Switch in the forget computer dialog that also removes the computer's network connection and Library source"
+  },
   "linkPinTitle": "Pasangkan dengan {name}",
+  "@linkPinTitle": {
+    "description": "Title of the dialog asking for the pairing PIN",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkPinMessage": "Masukkan PIN 6 digit yang tampil di komputer Anda.",
+  "@linkPinMessage": {
+    "description": "Instruction in the pairing PIN dialog"
+  },
   "linkPinField": "PIN",
+  "@linkPinField": {
+    "description": "Label of the pairing PIN field"
+  },
   "linkPinCode": "Komputer Anda menampilkan kode {code} di samping PIN. Pasangkan hanya jika kodenya sama.",
+  "@linkPinCode": {
+    "description": "Security check in the PIN dialog; the placeholder is 8 hexadecimal characters of the computer's certificate fingerprint, grouped as 'ab12 cd34'",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
   "linkPinNotOpen": "Pemasangan belum dibuka. Mulai pemasangan di Mornye pada komputer Anda untuk menampilkan PIN.",
+  "@linkPinNotOpen": {
+    "description": "Note in the PIN dialog when the computer reports that no pairing window is open"
+  },
   "linkPair": "Pasangkan",
+  "@linkPair": {
+    "description": "Action that sends the PIN to pair with the computer"
+  },
   "linkPaired": "Terpasang dengan {name}. Musiknya sedang ditambahkan ke Pustaka.",
+  "@linkPaired": {
+    "description": "Message after pairing succeeded",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkPairAgain": "Pasangkan lagi",
+  "@linkPairAgain": {
+    "description": "Action that repeats pairing with a computer that no longer accepts this phone"
+  },
   "linkTransfersTitle": "Transfer",
+  "@linkTransfersTitle": {
+    "description": "Mornye Link: title of the list of songs copied between this device and a linked phone or computer, and of the rows that open it"
+  },
   "linkTransfersInProgress": "Sedang berjalan",
+  "@linkTransfersInProgress": {
+    "description": "Section of the Transfers list for transfers that are running or waiting their turn"
+  },
   "linkTransfersFinished": "Selesai",
+  "@linkTransfersFinished": {
+    "description": "Section of the Transfers list for transfers that stopped: done, stopped by someone or failed"
+  },
   "linkTransfersClearFinished": "Hapus yang selesai",
+  "@linkTransfersClearFinished": {
+    "description": "Action that removes the finished transfers from the Transfers list; the copied songs stay"
+  },
   "linkTransfersEmptyTitle": "Belum ada transfer",
+  "@linkTransfersEmptyTitle": {
+    "description": "Title of the empty Transfers list, also the status of the row that opens it while there is none"
+  },
   "linkTransfersEmptyMessage": "Kirim atau simpan lagu dari menu lagu, album, atau pilihan.",
+  "@linkTransfersEmptyMessage": {
+    "description": "Hint under the empty Transfers list naming where a transfer starts (the Send to and Save to this device actions)"
+  },
   "linkTransfersSending": "Mengirim {count, plural, other{{count} lagu}} ke {name}",
+  "@linkTransfersSending": {
+    "description": "Title of a running or waiting transfer that copies this device's songs to a linked device",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkTransfersReceiving": "Menerima {count, plural, other{{count} lagu}} dari {name}",
+  "@linkTransfersReceiving": {
+    "description": "Title of a running or waiting transfer that copies a linked device's songs to this device",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkTransfersSendingSong": "Mengirim {title} ke {name}",
+  "@linkTransfersSendingSong": {
+    "description": "Title of a running or waiting transfer of one song from this device; the placeholder is the song's title",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkTransfersReceivingSong": "Menerima {title} dari {name}",
+  "@linkTransfersReceivingSong": {
+    "description": "Title of a running or waiting transfer of one song to this device; the placeholder is the song's title",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkTransfersSongsTo": "{count, plural, other{{count} lagu}} ke {name}",
+  "@linkTransfersSongsTo": {
+    "description": "Title of a finished transfer from this device to a linked one; its outcome shows below",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkTransfersSongsFrom": "{count, plural, other{{count} lagu}} dari {name}",
+  "@linkTransfersSongsFrom": {
+    "description": "Title of a finished transfer from a linked device to this one; its outcome shows below",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkTransfersSongTo": "{title} ke {name}",
+  "@linkTransfersSongTo": {
+    "description": "Title of a finished transfer of one song from this device; the placeholder is the song's title",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkTransfersSongFrom": "{title} dari {name}",
+  "@linkTransfersSongFrom": {
+    "description": "Title of a finished transfer of one song to this device; the placeholder is the song's title",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkTransfersPosition": "{position} dari {total}",
+  "@linkTransfersPosition": {
+    "description": "Which song of a running transfer is being copied, for example '3 of 12'",
+    "placeholders": {
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "linkTransfersPercent": "{percent}%",
+  "@linkTransfersPercent": {
+    "description": "How much of a transfer or song has been copied, as a percentage",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "linkTransfersWaiting": "Menunggu",
+  "@linkTransfersWaiting": {
+    "description": "Status of a transfer or song that waits for the ones before it"
+  },
   "linkTransfersSavedCount": "{count, plural, other{{count} tersimpan}}",
+  "@linkTransfersSavedCount": {
+    "description": "Outcome of a finished transfer: how many songs were copied",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "linkTransfersAlreadyThereCount": "{count, plural, other{{count} sudah ada}}",
+  "@linkTransfersAlreadyThereCount": {
+    "description": "Outcome of a finished transfer: how many songs the receiving device already had, so they were not copied again",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "linkTransfersFailedCount": "{count, plural, other{{count} gagal}}",
+  "@linkTransfersFailedCount": {
+    "description": "Outcome of a finished transfer: how many songs could not be copied",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "linkTransfersStopped": "{done, plural, =0{Dihentikan} other{Dihentikan setelah {done} dari {total}}}",
+  "@linkTransfersStopped": {
+    "description": "Outcome of a transfer someone stopped, with how many of its songs were finished",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "linkTransfersReasonDisconnected": "Koneksi terputus",
+  "@linkTransfersReasonDisconnected": {
+    "description": "Why a transfer failed: the devices lost their connection"
+  },
   "linkTransfersReasonNoFolder": "Pilih folder download dulu",
+  "@linkTransfersReasonNoFolder": {
+    "description": "Why a transfer to this device failed: no download folder is set"
+  },
   "linkTransfersReasonNoFolderPeer": "{name} belum punya folder download",
+  "@linkTransfersReasonNoFolderPeer": {
+    "description": "Why a transfer to the linked device failed: that device has no download folder set",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkTransfersReasonBusy": "Sedang sibuk, coba lagi nanti",
+  "@linkTransfersReasonBusy": {
+    "description": "Why a transfer failed: the receiving device could not take it now"
+  },
   "linkTransfersReasonError": "Terjadi kesalahan",
+  "@linkTransfersReasonError": {
+    "description": "Why a transfer failed, when there is no more specific reason"
+  },
   "linkTransfersSongSaved": "Tersimpan",
+  "@linkTransfersSongSaved": {
+    "description": "State of one song in a transfer: it was copied"
+  },
   "linkTransfersSongAlreadyThere": "Sudah ada",
+  "@linkTransfersSongAlreadyThere": {
+    "description": "State of one song in a transfer: the receiving device already had it"
+  },
   "linkTransfersSongFailed": "Gagal",
+  "@linkTransfersSongFailed": {
+    "description": "State of one song in a transfer: it could not be copied"
+  },
   "linkTransfersSongCopying": "Menyalin",
+  "@linkTransfersSongCopying": {
+    "description": "State of the song a transfer copies right now"
+  },
   "linkTransfersSongNotCopied": "Tidak disalin",
+  "@linkTransfersSongNotCopied": {
+    "description": "State of a song a stopped or failed transfer did not reach"
+  },
   "linkTransfersStop": "Hentikan transfer",
+  "@linkTransfersStop": {
+    "description": "Tooltip of the button that stops a running or waiting transfer; songs already copied stay"
+  },
   "linkTransfersActiveCount": "{count, plural, other{{count} transfer}}",
+  "@linkTransfersActiveCount": {
+    "description": "Status of the row that opens the Transfers list while several transfers run, followed by their progress",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "linkTransfersFinishedCount": "{count, plural, other{{count} transfer selesai}}",
+  "@linkTransfersFinishedCount": {
+    "description": "Status of the row that opens the Transfers list when none runs: how many finished since the app opened",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "linkErrorBadPin": "PIN tersebut salah. Periksa PIN di komputer Anda dan coba lagi.",
+  "@linkErrorBadPin": {
+    "description": "Pairing error when the PIN is wrong"
+  },
   "linkErrorPairingClosed": "Pemasangan tidak dibuka di komputer Anda. Mulai pemasangan di sana, lalu coba lagi.",
+  "@linkErrorPairingClosed": {
+    "description": "Pairing error when the computer has no pairing window open"
+  },
   "linkErrorTooManyAttempts": "Terlalu banyak percobaan. Tunggu sebentar, lalu coba lagi.",
+  "@linkErrorTooManyAttempts": {
+    "description": "Pairing error when the computer rate limits pairing attempts"
+  },
   "linkErrorCertificateTitle": "Komputer tidak terverifikasi",
+  "@linkErrorCertificateTitle": {
+    "description": "Title of the warning shown when the computer's certificate does not match what it reported"
+  },
   "linkErrorCertificate": "Sertifikat keamanan komputer tidak cocok dengan yang dilaporkannya. Seseorang di jaringan ini mungkin menyadap koneksi, jadi pemasangan dihentikan.",
+  "@linkErrorCertificate": {
+    "description": "Warning shown when the certificate seen during the connection differs from the computer's reported fingerprint"
+  },
   "linkErrorIncompatible": "Komputer ini menjalankan versi Mornye yang tidak dapat dipasangkan dengan ponsel ini. Perbarui Mornye di kedua perangkat.",
+  "@linkErrorIncompatible": {
+    "description": "Pairing error when the computer is not a compatible Mornye desktop"
+  },
   "linkErrorUnreachable": "Komputer tidak dapat dijangkau. Pastikan Mornye terbuka di komputer dan kedua perangkat berada di jaringan yang sama.",
+  "@linkErrorUnreachable": {
+    "description": "Pairing error when the computer cannot be reached"
+  },
   "linkErrorTimeout": "Komputer tidak menjawab tepat waktu. Coba lagi.",
+  "@linkErrorTimeout": {
+    "description": "Pairing error when the computer does not answer"
+  },
   "linkErrorInvalidAddress": "Masukkan alamat dan port yang valid, misalnya 192.168.1.20 dan 47710.",
+  "@linkErrorInvalidAddress": {
+    "description": "Error for an address or port that cannot be used"
+  },
   "linkErrorFailed": "Pemasangan gagal. Coba lagi.",
+  "@linkErrorFailed": {
+    "description": "Generic pairing error"
+  },
   "linkLocalNetworkTitle": "Perlu akses jaringan lokal",
+  "@linkLocalNetworkTitle": {
+    "description": "Title of the notice shown when the phone is not allowed to use the local network"
+  },
   "linkLocalNetworkMessage": "Mornye memerlukan akses jaringan lokal untuk menemukan komputer Anda dan terhubung ke sana.",
+  "@linkLocalNetworkMessage": {
+    "description": "Explains why local network access is needed"
+  },
   "linkLocalNetworkAllow": "Izinkan akses",
+  "@linkLocalNetworkAllow": {
+    "description": "Button that asks for local network access again"
+  },
   "linkWifiOffTitle": "Tidak terhubung ke Wi-Fi",
+  "@linkWifiOffTitle": {
+    "description": "Title of the notice shown when the phone is not connected to Wi-Fi or Ethernet"
+  },
   "linkWifiOffMessage": "Hubungkan ponsel ini ke jaringan Wi-Fi yang sama dengan komputer Anda.",
+  "@linkWifiOffMessage": {
+    "description": "Explains that the phone must join the computer's Wi-Fi network"
+  },
   "linkIssueUnauthorized": "{name} tidak lagi menerima ponsel ini. Pasangkan lagi untuk terhubung kembali.",
+  "@linkIssueUnauthorized": {
+    "description": "Notice when the paired computer refuses the phone's key",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkIssueCertificate": "{name} menampilkan sertifikat keamanan yang berbeda. Pasangkan lagi hanya jika Anda memasang ulang atau mengatur ulang Mornye di komputer tersebut.",
+  "@linkIssueCertificate": {
+    "description": "Warning when a paired computer's certificate changed",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkIssueIncompatible": "Perbarui Mornye di ponsel ini dan di {name} untuk terhubung.",
+  "@linkIssueIncompatible": {
+    "description": "Notice when the paired computer speaks another protocol version",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "playlistEditOrder": "Ubah urutan",
+  "@playlistEditOrder": {
+    "description": "Playlist header action and page title for reordering the playlist's tracks"
+  },
   "playlistEditOrderDescription": "Seret lagu lewat pegangannya, atau sentuh lama, untuk memindahkannya.",
+  "@playlistEditOrderDescription": {
+    "description": "Explanation at the top of the playlist reorder page"
+  },
   "playlistEditOrderSaved": "Urutan playlist disimpan",
   "collectionOrderSaved": "Urutan lagu disimpan",
   "collectionOrderChanged": "Koleksi ini berubah saat diedit. Silakan atur ulang urutannya.",
   "collectionOrderSaveFailed": "Urutan lagu tidak dapat disimpan. Coba lagi.",
+  "@playlistEditOrderSaved": {
+    "description": "Snackbar after saving a new playlist track order"
+  },
   "playlistCreateEmpty": "Playlist kosong",
+  "@playlistCreateEmpty": {
+    "description": "Create playlist option that starts with no tracks"
+  },
   "playlistCreateEmptySubtitle": "Tambahkan lagu nanti dari daftar mana pun",
+  "@playlistCreateEmptySubtitle": {
+    "description": "Subtitle of the empty playlist option"
+  },
   "playlistCreateFromFolder": "Dari folder",
+  "@playlistCreateFromFolder": {
+    "description": "Create playlist option that uses the tracks of one Library folder"
+  },
   "playlistCreateFromFolderSubtitle": "Semua lagu di satu folder Koleksi Anda",
+  "@playlistCreateFromFolderSubtitle": {
+    "description": "Subtitle of the create playlist from folder option"
+  },
   "playlistImportFile": "Impor file playlist",
+  "@playlistImportFile": {
+    "description": "Create playlist option that imports an M3U or CSV file"
+  },
   "playlistImportFileSubtitle": "M3U, M3U8, atau CSV, dicocokkan dengan file di perangkat ini",
+  "@playlistImportFileSubtitle": {
+    "description": "Subtitle of the import playlist file option"
+  },
   "playlistFolderPickerTitle": "Pilih folder",
+  "@playlistFolderPickerTitle": {
+    "description": "Title of the sheet listing Library folders to turn into a playlist"
+  },
   "playlistFolderPickerEmptyTitle": "Belum ada folder",
+  "@playlistFolderPickerEmptyTitle": {
+    "description": "Title of the empty folder picker when no Library folder has tracks"
+  },
   "playlistFolderPickerEmpty": "Belum ada lagu yang dipindai. Tambahkan folder Koleksi lalu pindai terlebih dahulu.",
+  "@playlistFolderPickerEmpty": {
+    "description": "Shown when no Library folder has tracks to create a playlist from"
+  },
   "playlistCreatedWithTracks": "{name} dibuat dengan {count, plural, =1{1 lagu} other{{count} lagu}}",
+  "@playlistCreatedWithTracks": {
+    "description": "Snackbar after creating a playlist from a folder",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "playlistImportResult": "{count, plural, =1{1 lagu} other{{count} lagu}} diimpor ke {name}, {matched} cocok dengan file di perangkat ini",
+  "@playlistImportResult": {
+    "description": "Snackbar after importing a playlist file; matched counts tracks linked to a local file",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      },
+      "matched": {
+        "type": "int"
+      }
+    }
+  },
   "playlistImportNoTracks": "Tidak ada lagu di file ini",
+  "@playlistImportNoTracks": {
+    "description": "Snackbar when an imported playlist file has no entries"
+  },
   "playlistImportFailed": "File playlist ini tidak dapat dibaca",
+  "@playlistImportFailed": {
+    "description": "Snackbar when reading or parsing an imported playlist file fails"
+  },
+  "recognizeTitle": "Kenali Lagu",
+  "@recognizeTitle": {
+    "description": "Title of the screen that identifies a song playing nearby through the microphone (keep short)"
+  },
+  "recognizeSearchTooltip": "Kenali lagu yang sedang diputar di sekitar",
+  "@recognizeSearchTooltip": {
+    "description": "Tooltip of the microphone button in the search field that opens song identification"
+  },
+  "recognizeIdleTitle": "Lagi muter apa?",
+  "@recognizeIdleTitle": {
+    "description": "Headline of the song identification screen before listening starts"
+  },
+  "recognizeIdleMessage": "Dekatkan perangkat ke musik, lalu ketuk untuk mendengarkan.",
+  "@recognizeIdleMessage": {
+    "description": "Hint under the headline before listening starts"
+  },
+  "recognizeStartListening": "Mulai dengarkan",
+  "@recognizeStartListening": {
+    "description": "Accessible name of the large microphone button that starts listening"
+  },
+  "recognizeServiceNote": "Sidik jari suara dikirim ke Shazam untuk menemukan lagunya. Rekaman tetap di perangkat kamu.",
+  "@recognizeServiceNote": {
+    "description": "Privacy note on the identification screen; Shazam is the recognition service and must not be translated"
+  },
+  "recognizeListening": "Mendengarkan…",
+  "@recognizeListening": {
+    "description": "Status while the microphone listens for a song"
+  },
+  "recognizeListeningMessage": "Biarkan musik tetap diputar di dekat perangkat kamu.",
+  "@recognizeListeningMessage": {
+    "description": "Hint while the microphone listens"
+  },
+  "recognizeSearching": "Mencari…",
+  "@recognizeSearching": {
+    "description": "Status after listening stops while the last answer is on its way"
+  },
+  "recognizeNoMatchTitle": "Tidak ada yang cocok",
+  "@recognizeNoMatchTitle": {
+    "description": "Title when the recognition service did not know the song"
+  },
+  "recognizeNoMatchMessage": "Coba lagi lebih dekat ke musik, atau saat volumenya lebih keras.",
+  "@recognizeNoMatchMessage": {
+    "description": "Hint when no song was found"
+  },
+  "recognizeTryAgain": "Coba Lagi",
+  "@recognizeTryAgain": {
+    "description": "Button that starts listening again after no match or an error"
+  },
+  "recognizeQuietTitle": "Musiknya tidak terdengar",
+  "@recognizeQuietTitle": {
+    "description": "Title when the microphone captured too little or too quiet audio to identify"
+  },
+  "recognizeQuietMessage": "Dekatkan ke musik lalu coba lagi.",
+  "@recognizeQuietMessage": {
+    "description": "Hint when the captured audio was too quiet or short"
+  },
+  "recognizeNetworkTitle": "Tidak ada koneksi",
+  "@recognizeNetworkTitle": {
+    "description": "Title when identification failed because the network is unreachable"
+  },
+  "recognizeNetworkMessage": "Periksa koneksi internet kamu lalu coba lagi.",
+  "@recognizeNetworkMessage": {
+    "description": "Hint when identification failed because of the network"
+  },
+  "recognizeRateLimitedTitle": "Terlalu banyak percobaan",
+  "@recognizeRateLimitedTitle": {
+    "description": "Title when the recognition service asked to slow down"
+  },
+  "recognizeRateLimitedMessage": "Tunggu sebentar, lalu coba lagi.",
+  "@recognizeRateLimitedMessage": {
+    "description": "Hint when the recognition service rate limited the app"
+  },
+  "recognizeUnavailableTitle": "Pengenalan tidak tersedia",
+  "@recognizeUnavailableTitle": {
+    "description": "Title when the recognition service failed or answered unexpectedly"
+  },
+  "recognizeUnavailableMessage": "Layanan pengenalan tidak merespons. Coba lagi nanti.",
+  "@recognizeUnavailableMessage": {
+    "description": "Hint when the recognition service failed"
+  },
+  "recognizeMicrophoneTitle": "Mikrofon tidak tersedia",
+  "@recognizeMicrophoneTitle": {
+    "description": "Title when the microphone could not record"
+  },
+  "recognizeMicrophoneMessage": "Tidak ada mikrofon yang tersedia, atau aplikasi lain sedang menggunakannya.",
+  "@recognizeMicrophoneMessage": {
+    "description": "Hint when the microphone could not record"
+  },
+  "recognizePermissionTitle": "Akses mikrofon mati",
+  "@recognizePermissionTitle": {
+    "description": "Title when microphone permission was denied"
+  },
+  "recognizePermissionMessage": "Mornye menggunakan mikrofon hanya saat kamu mengenali lagu.",
+  "@recognizePermissionMessage": {
+    "description": "Explanation when microphone permission was denied"
+  },
+  "recognizePermissionAllow": "Izinkan Mikrofon",
+  "@recognizePermissionAllow": {
+    "description": "Button that asks for microphone permission again"
+  },
+  "recognizePlay": "Putar di Mornye",
+  "@recognizePlay": {
+    "description": "Button that plays the identified song from the downloads or library"
+  },
+  "recognizeSearch": "Cari di Mornye",
+  "@recognizeSearch": {
+    "description": "Button that searches for the identified song when it is not in the library"
+  },
+  "recognizeOpenInShazam": "Buka di Shazam",
+  "@recognizeOpenInShazam": {
+    "description": "Button that opens the identified song on the Shazam website; Shazam must not be translated"
+  },
+  "recognizeListenAgain": "Dengarkan Lagi",
+  "@recognizeListenAgain": {
+    "description": "Button that starts a new identification from a result"
+  },
+  "recognizeHistory": "Baru Dikenali",
+  "@recognizeHistory": {
+    "description": "Section header for the list of songs identified before"
+  },
+  "recognizeClearHistory": "Hapus lagu yang dikenali",
+  "@recognizeClearHistory": {
+    "description": "Tooltip of the header button that clears the identification history"
+  },
+  "recognizeClearHistoryMessage": "Hapus semua lagu dari daftar ini?",
+  "@recognizeClearHistoryMessage": {
+    "description": "Confirmation message before clearing the identification history"
+  },
+  "collectionSuggestionsTitle": "Lagu yang disarankan",
+  "@collectionSuggestionsTitle": {
+    "description": "Heading of the songs suggested below an album, single or playlist"
+  },
+  "collectionSuggestionsRelated": "Berdasarkan lagu di atas",
+  "@collectionSuggestionsRelated": {
+    "description": "Line under the suggestions heading when an extension suggested songs like the album's or playlist's"
+  },
+  "collectionSuggestionsByArtists": "Lainnya dari artis ini",
+  "@collectionSuggestionsByArtists": {
+    "description": "Line under the suggestions heading when the songs were found by searching the album's or playlist's artists"
+  },
+  "collectionSuggestionsRefresh": "Sarankan lagu lain",
+  "@collectionSuggestionsRefresh": {
+    "description": "Tooltip of the button that loads other suggestions"
+  },
   "lastfmDescription": "Catat aktivitas mendengarkan dan tampilkan lagu yang diputar di Last.fm.",
   "lastfmConnect": "Hubungkan Last.fm",
   "lastfmConnecting": "Menghubungkan ke Last.fm...",
@@ -8437,16 +10489,186 @@
   "lastfmUnavailable": "Last.fm tidak tersedia pada build ini.",
   "lastfmRejected": "Last.fm menolak scrobble. Periksa tag judul dan artis lagu tersebut.",
   "lastfmPending": "{count, plural, =1{1 scrobble menunggu sinkronisasi} other{{count} scrobble menunggu sinkronisasi}}",
+  "@lastfmPending": {
+    "description": "Number of saved Last.fm scrobbles awaiting submission",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "audioOutputSystem": "Perangkat ini dan Bluetooth",
   "audioOutputCast": "Cast ke TV",
   "audioOutputCastDescription": "Perangkat Google Cast di jaringan Wi-Fi yang sama",
   "audioOutputStopCasting": "Hentikan casting",
   "audioOutputCastUnavailable": "Google Cast tidak dapat dibuka. Periksa Google Play services dan akses jaringan lokal.",
-  "lyricsAiMode": "Mode Terjemahan",
-  "lyricsAiModeFast": "Cepat",
-  "lyricsAiModeFastDescription": "Menerjemahkan per baris tanpa timing kata. Lebih cepat dengan keluaran lebih sedikit.",
-  "lyricsAiModeSynced": "Sinkron",
-  "lyricsAiModeSyncedDescription": "Menyelaraskan terjemahan dan romanisasi dengan kata serta frasa yang dinyanyikan. Lebih lama dan memerlukan lirik dengan timing kata.",
+  "audioOutputAirPlay": "AirPlay dan Bluetooth",
+  "@audioOutputAirPlay": {
+    "description": "iOS Audio output sheet row that opens the system picker for AirPlay, Bluetooth and this iPhone"
+  },
+  "audioOutputCastSearching": "Mencari perangkat Google Cast…",
+  "@audioOutputCastSearching": {
+    "description": "Shown in the Cast device picker on iOS and desktop while no receiver has been found on the network yet"
+  },
+  "audioOutputCastConnectFailed": "Tidak dapat terhubung ke {device}",
+  "@audioOutputCastConnectFailed": {
+    "description": "Snackbar after connecting to a Google Cast receiver failed; device is the name the owner gave it",
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "collectionSuggestionsAddHere": "Tambahkan ke playlist ini",
+  "@collectionSuggestionsAddHere": {
+    "description": "Tooltip of the button that adds a suggested song to the user's playlist shown above"
+  },
+  "sectionExistingDownloads": "File yang Ada",
+  "@sectionExistingDownloads": {
+    "description": "Files settings section header for actions on already-downloaded files"
+  },
+  "reorganizeLibraryTitle": "Terapkan Aturan ke File yang Ada",
+  "@reorganizeLibraryTitle": {
+    "description": "Files settings action that moves and renames already-downloaded tracks to match the current folder and filename rules"
+  },
+  "reorganizeLibrarySubtitle": "Pindahkan dan ganti nama unduhan serta file Perpustakaan Lokal di folder unduhan kamu agar mengikuti aturan folder dan nama file di atas",
+  "@reorganizeLibrarySubtitle": {
+    "description": "Subtitle of the apply-rules-to-existing-files action"
+  },
+  "reorganizeLibraryScanning": "Memeriksa file kamu…",
+  "@reorganizeLibraryScanning": {
+    "description": "Shown while Mornye works out which downloaded files need to move"
+  },
+  "reorganizeLibraryBusy": "Tunggu unduhan yang sedang berjalan selesai sebelum merapikan file",
+  "@reorganizeLibraryBusy": {
+    "description": "Snackbar when the user tries to reorganize files while downloads are running"
+  },
+  "reorganizeLibraryNothingTitle": "Sudah Rapi",
+  "@reorganizeLibraryNothingTitle": {
+    "description": "Dialog title when every downloaded file already follows the rules"
+  },
+  "reorganizeLibraryNothingMessage": "{count, plural, =0{Tidak ada trek di folder unduhan kamu untuk dirapikan. File yang tidak diunduh Mornye akan disertakan setelah foldernya ditambahkan dan dipindai di Perpustakaan Lokal.} =1{1 trek di folder unduhan kamu sudah sesuai aturan penamaan saat ini. File yang tidak diunduh Mornye akan disertakan setelah foldernya ditambahkan dan dipindai di Perpustakaan Lokal.} other{{count} trek di folder unduhan kamu sudah sesuai aturan penamaan saat ini. File yang tidak diunduh Mornye akan disertakan setelah foldernya ditambahkan dan dipindai di Perpustakaan Lokal.}}",
+  "@reorganizeLibraryNothingMessage": {
+    "description": "Dialog message when there is nothing to move",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reorganizeLibraryConfirmTitle": "Rapikan {count} {count, plural, =1{file} other{file}}?",
+  "@reorganizeLibraryConfirmTitle": {
+    "description": "Confirmation dialog title before moving files",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reorganizeLibraryConfirmMessage": "Trek ini akan dipindahkan atau diganti namanya agar sesuai setelan File kamu saat ini, menggunakan tag-nya. File lirik (.lrc) di sebelahnya juga ikut dipindahkan, dan tautan unduhan kamu akan diperbarui. File yang tidak diunduh Mornye akan dirapikan di tempat.",
+  "@reorganizeLibraryConfirmMessage": {
+    "description": "Confirmation dialog body before moving files"
+  },
+  "reorganizeLibraryExamples": "Misalnya:",
+  "@reorganizeLibraryExamples": {
+    "description": "Label above a few sample moves in the reorganize confirmation dialog"
+  },
+  "reorganizeLibraryMoreChanges": "…dan {count} lainnya",
+  "@reorganizeLibraryMoreChanges": {
+    "description": "Shown under the sample moves when more files will be moved",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reorganizeLibraryAlreadyOrganized": "{count} {count, plural, =1{trek sudah cocok} other{trek sudah cocok}} dan akan tetap di tempatnya.",
+  "@reorganizeLibraryAlreadyOrganized": {
+    "description": "Note in the reorganize confirmation dialog",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reorganizeLibraryOutsideFolder": "{count} {count, plural, =1{trek} other{trek}} disimpan di luar folder unduhan saat ini dan akan dibiarkan.",
+  "@reorganizeLibraryOutsideFolder": {
+    "description": "Note in the reorganize confirmation dialog",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reorganizeLibraryMissing": "{count} {count, plural, =1{file} other{file}} tidak dapat ditemukan dan akan dilewati.",
+  "@reorganizeLibraryMissing": {
+    "description": "Note in the reorganize confirmation dialog",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reorganizeLibraryUntagged": "{count} {count, plural, =1{file tidak punya} other{file tidak punya}} tag artis dan akan dibiarkan.",
+  "@reorganizeLibraryUntagged": {
+    "description": "Note in the reorganize confirmation dialog about scanned files without tags",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reorganizeLibraryScanHint": "File yang tidak diunduh Mornye hanya disertakan setelah foldernya ditambahkan dan dipindai di Perpustakaan Lokal.",
+  "@reorganizeLibraryScanHint": {
+    "description": "Hint in the reorganize confirmation dialog about which files are covered"
+  },
+  "reorganizeLibraryKeepsPlaylistFolders": "Aturan folder kamu menggunakan nama playlist, yang tidak disimpan Mornye untuk unduhan lama, jadi file tetap di foldernya saat ini dan hanya diganti namanya.",
+  "@reorganizeLibraryKeepsPlaylistFolders": {
+    "description": "Warning in the reorganize confirmation dialog when the folder rule depends on the playlist"
+  },
+  "reorganizeLibraryDropsPlaylistFolders": "Mornye tidak menyimpan playlist asal unduhan lama, jadi trek di dalam folder playlist akan dipindahkan keluar dari folder tersebut.",
+  "@reorganizeLibraryDropsPlaylistFolders": {
+    "description": "Warning in the reorganize confirmation dialog when playlist folders are enabled"
+  },
+  "reorganizeLibrarySafNote": "Folder unduhan kamu dipilih lewat pemilih folder Android, jadi setiap file disalin ke tempat barunya lalu dihapus. Ini bisa memakan waktu lebih lama di perangkat Android lama.",
+  "@reorganizeLibrarySafNote": {
+    "description": "Note in the reorganize confirmation dialog in Android SAF storage mode"
+  },
+  "reorganizeLibraryConfirmAction": "Pindahkan File",
+  "@reorganizeLibraryConfirmAction": {
+    "description": "Confirm button of the reorganize dialog"
+  },
+  "reorganizeLibraryMoving": "Memindahkan file",
+  "@reorganizeLibraryMoving": {
+    "description": "Title of the progress dialog while files are moved"
+  },
+  "reorganizeLibraryDone": "Memindahkan {moved} dari {total} {total, plural, =1{file} other{file}}",
+  "@reorganizeLibraryDone": {
+    "description": "Snackbar after reorganizing files",
+    "placeholders": {
+      "moved": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "reorganizeLibraryDoneWithFailures": "Memindahkan {moved} dari {total} {total, plural, =1{file} other{file}} · {failed} gagal",
+  "@reorganizeLibraryDoneWithFailures": {
+    "description": "Snackbar after reorganizing files when some moves failed",
+    "placeholders": {
+      "moved": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "failed": {
+        "type": "int"
+      }
+    }
+  },
   "offlineSave": "Simpan offline",
   "offlineOnDevice": "Di perangkat ini",
   "offlineOnIPhone": "Di iPhone",
@@ -8461,9 +10683,117 @@
   "offlineDeleteServerMessage": "Hapus file asli dari server? Salinan offline di perangkat ini tetap disimpan.",
   "offlineSaving": "Menyimpan offline",
   "offlineResult": "Disimpan {saved}, sudah tersedia {skipped}, gagal {failed}",
+  "@offlineResult": {
+    "placeholders": {
+      "saved": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      },
+      "failed": {
+        "type": "int"
+      }
+    }
+  },
   "offlineFailed": "Gagal menyimpan salinan offline. Periksa koneksi server dan izin folder download.",
   "offlineNoSongs": "Tidak ada lagu Library jaringan dalam pilihan ini.",
   "offlineCopyUnavailable": "Salinan offline tidak tersedia. Simpan kembali sebelum menghapus salinan server.",
   "offlinePlayingLocal": "Memutar dari perangkat ini",
-  "offlineStreaming": "Streaming dari {server}"
+  "offlineStreaming": "Streaming dari {server}",
+  "@offlineStreaming": {
+    "placeholders": {
+      "server": {
+        "type": "String"
+      }
+    }
+  },
+  "openAudio": "Buka audio",
+  "openAudioFiles": "Buka file audio",
+  "openAudioFolder": "Putar folder",
+  "reorganizeLibraryFailed": "Tidak dapat merapikan file kamu: {error}",
+  "@reorganizeLibraryFailed": {
+    "description": "Snackbar when planning or applying the reorganization fails",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "lyricsEditTitle": "Edit lirik",
+  "@lyricsEditTitle": {
+    "description": "Lyrics menu action and title of the lyrics editor, which edits lines and their times"
+  },
+  "lyricsEditWrite": "Tulis lirik",
+  "@lyricsEditWrite": {
+    "description": "Button under 'No lyrics' in the player that opens the lyrics editor with an empty line"
+  },
+  "lyricsEditSetTime": "Atur waktu",
+  "@lyricsEditSetTime": {
+    "description": "Lyrics editor button that gives the selected line the current playback position, then selects the next line"
+  },
+  "lyricsEditSetTimeTooltip": "Berikan waktu posisi saat ini ke baris yang dipilih",
+  "lyricsEditSaved": "Lirik disimpan",
+  "lyricsEditEarlier": "−0,1",
+  "lyricsEditLater": "+0,1",
+  "lyricsEditEarlierTooltip": "Geser 0,1 dtk lebih awal",
+  "lyricsEditLaterTooltip": "Geser 0,1 dtk lebih lambat",
+  "lyricsEditNoTime": "Tanpa waktu",
+  "lyricsEditPlayFrom": "Putar dari {time}",
+  "lyricsEditOutOfOrder": "Lebih awal dari baris sebelumnya",
+  "lyricsEditLineHint": "Baris lirik",
+  "lyricsEditAddLine": "Tambah baris",
+  "lyricsEditInsertBelow": "Sisipkan baris di bawah",
+  "lyricsEditRemoveTime": "Hapus waktu",
+  "lyricsEditDeleteLine": "Hapus baris",
+  "lyricsEditLineActions": "Aksi baris",
+  "lyricsEditSaveFailed": "Tidak dapat menyimpan lirik ke file ini",
+  "lyricsEditReadOnly": "Lirik tidak dapat disimpan ke file lagu ini",
+  "diagnosticsExportLogsSubtitle": "Bagikan log diagnostik terenkripsi untuk bantuan dari dukungan",
+  "equalizerPresetSaveMessage": "Simpan preset kamu dengan nilai dan frekuensi saat ini.",
+  "localMusicFoldersWarning": "Buat cadangan dulu. Menghapus folder ini akan menghapus semua {count, plural, =1{{count} lagu} other{{count} lagu}} di dalamnya dari Perpustakaan Mornye. File di perangkatmu tidak akan dihapus.",
+  "localMusicFoldersRemovedCount": "{count, plural, =1{Menghapus 1 folder} other{Menghapus {count} folder}} dari perpustakaan",
+  "trackStorageChangeError": "Gagal memindahkan {count, plural, =1{lagu} other{lagu}}. Periksa ruang dan izin, lalu coba lagi.",
+  "trackStorageDeleteWithDownloadConfirm": "Hapus {count, plural, =1{lagu yang dipilih} other{{count} lagu yang dipilih}} dari perangkat? Ini juga akan menghapus unduhan yang cocok. Data streaming tidak akan tersentuh.",
+  "trackStorageDeleteWithDownloadLocalConfirm": "Hapus {count, plural, =1{lagu yang dipilih} other{{count} lagu yang dipilih}} dari perangkat? Ini juga akan menghapus unduhan yang cocok. Data streaming tidak akan tersentuh. File asli tidak akan dihapus dari disk.",
+  "trackConvertSameFormat": "{format} sudah sama jernihnya dengan file ini ({sourceFormat}).",
+  "trackConvertBitrateClamped": "Output ini tidak bisa menggunakan {requested}. Mornye akan menggunakan {bitrate} sebagai gantinya.",
+  "trackConvertKeepOriginalOff": "File asli akan diganti setelah konversi selesai.",
+  "trackConvertKeepOriginalOn": "File asli akan tetap disimpan.",
+  "trackConvertSelectionSubtitle": "Ubah format {count, plural, =1{1 lagu yang dipilih} other{{count} lagu yang dipilih}} yang sudah ada di perangkat ini.",
+  "trackConvertAlsoConvertDownloads": "Juga ubah {count, plural, =1{1 salinan unduhan} other{{count} salinan unduhan}} yang cocok",
+  "trackConvertNoDownloadedCopies": "Lagu lokal saja. Tidak ada salinan unduhan yang dipilih.",
+  "trackRemoveDownloadConfirm": "Hapus unduhan untuk {count, plural, =1{lagu yang dipilih} other{{count} lagu yang dipilih}}? Lagu tetap bisa diputar lewat streaming.",
+  "trackDeleteConfirm": "Hapus {count, plural, =1{lagu yang dipilih} other{{count} lagu yang dipilih}} dari perangkat? Data streaming tidak akan tersentuh.",
+  "trackDeleteLocalConfirm": "Hapus {count, plural, =1{lagu yang dipilih} other{{count} lagu yang dipilih}} dari perangkat? Data streaming tidak akan tersentuh. File asli tidak akan dihapus dari disk.",
+  "jellyfinRemoveDownloadMessage": "Hapus unduhan Jellyfin ini? Lagu tetap ada di perpustakaan Jellyfin kamu.",
+  "jellyfinClearDownloadsNoFiles": "Tidak ada lagu Jellyfin yang diunduh untuk dihapus.",
+  "jellyfinClearDownloadsConfirm": "Hapus {count, plural, =1{1 lagu} other{{count} lagu}} Jellyfin yang diunduh? Lagu tetap ada di perpustakaan Jellyfin kamu.",
+  "jellyfinServerUnreachable": "Tidak dapat menjangkau server Jellyfin. Periksa alamat server dan jaringan kamu.",
+  "jellyfinAuthFailed": "Login gagal. Periksa nama pengguna dan kata sandi kamu, atau sambungkan ulang dengan token akses.",
+  "jellyfinAuthRejected": "Server menolak kredensial ini. Periksa nama pengguna dan kata sandi kamu, atau sambungkan ulang dengan token akses.",
+  "jellyfinServerError": "Server Jellyfin melaporkan kesalahan ({statusCode}). Coba lagi atau periksa server.",
+  "jellyfinUnexpectedResponse": "Server Jellyfin mengembalikan respons yang tidak terduga. Periksa alamat server.",
+  "trackRemoveLocalDownloadConfirm": "Hapus file unduhan untuk {count, plural, =1{lagu yang dipilih} other{{count} lagu yang dipilih}}? Entri Perpustakaan Lokal tetap ada.",
+  "trackDeleteLocalDownloadConfirm": "Hapus file unduhan untuk {count, plural, =1{lagu yang dipilih} other{{count} lagu yang dipilih}} dari perangkat? Entri Perpustakaan Lokal tetap ada. File asli tidak akan dihapus dari disk.",
+  "downloadedSongDeleteMessage": "Hapus \"{title}\" dari perangkat ini? Lagu hanya bisa diputar lagi saat ada internet.",
+  "songRemoveDownloadConfirm": "Hapus file unduhan untuk \"{title}\"? Lagu Perpustakaan Lokal tetap ada di perpustakaannya.",
+  "songDeleteDownloadConfirm": "Hapus file unduhan \"{title}\" dari perangkat? Lagu Perpustakaan Lokal tetap ada di perpustakaannya. File asli tidak akan dihapus dari disk.",
+  "homeMixEmptyLibrary": "Unduh lagu atau impor Perpustakaan Lokal kamu untuk mendapatkan mix yang dibuat dari selera kamu.",
+  "homeMixEmptyListening": "Putar beberapa lagu dulu, lalu mix akan mulai muncul di sini.",
+  "trackMixUnavailableOffline": "Mix tidak tersedia untuk lagu yang diunduh di mode offline.",
+  "snackbarLocalTracksRemoved": "Menghapus {count, plural, =1{1 trek lokal} other{{count} trek lokal}} dari penyimpanan perangkat",
+  "snackbarLocalTracksDeleteFailed": "Gagal menghapus {count, plural, =1{1 trek lokal} other{{count} trek lokal}}",
+  "extensionSuggestedProvider": "Saran untuk {field}",
+  "extensionSuggestedFieldDescription": "Pilih ekstensi mana yang ditampilkan sebagai saran untuk {field}, atau nonaktifkan saran untuk bidang itu.",
+  "extensionNoTrackResults": "Pilihan {field} untuk {track} tidak mengembalikan hasil.",
+  "selectionAlbumArtSet": "Gambar album diperbarui untuk {count, plural, =1{1 lagu} other{{count} lagu}}.",
+  "selectionAlbumArtFailed": "Tidak dapat memperbarui gambar album untuk {count, plural, =1{1 lagu} other{{count} lagu}}.",
+  "metadataEditorListenToThisSection": "Dengarkan bagian ini",
+  "metadataEditorCantReadFile": "Metadata file asli ini tidak dapat dibaca",
+  "snackbarFavoriteAdded": "Ditambahkan \"{trackName}\" ke Favorit",
+  "selectionShareTitle": "Bagikan {count} {count, plural, =1{lagu} other{lagu}}",
+  "selectionShareMessage": "Lagu Mornye ({count, plural, =1{1 lagu} other{{count} lagu}})\\nDibagikan {date}\\n\\n{list}",
+  "errorCouldNotPlay": "Tidak dapat memutar \"{trackName}\"",
+  "errorCacheLimitExceeded": "Batas cache terlampaui"
 }
